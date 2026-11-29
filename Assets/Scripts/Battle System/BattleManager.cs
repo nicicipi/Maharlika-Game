@@ -346,7 +346,6 @@ public class BattleManager : MonoBehaviour
                 break;
 
             enemy.SelectCharacter(true);
-            yield return new WaitForSeconds(.5f);
 
             yield return enemy.ProcessStatusEffects(true);
 

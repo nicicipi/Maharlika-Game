@@ -25,6 +25,6 @@ public class StatusEffect_Provoked : StatusEffectData
     public override bool RemoveStatusEffect(BattleCharacters target)
     {
         target.SetPriorityTarget(null);
-        return true;
+        return false;
     }
 }

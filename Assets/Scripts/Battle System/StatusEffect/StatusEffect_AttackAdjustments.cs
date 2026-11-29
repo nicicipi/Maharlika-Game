@@ -24,7 +24,7 @@ public class StatusEffect_AttackAdjustments : StatusEffectData
     {
         NotificationPanel.Singleton.ShowNotification($"{target.CharacterName} " + followupDescription);
         target.FlickerColor(color, duration, 1);
-        return true;
+        return false;
     }
 
     public override bool RemoveStatusEffect(BattleCharacters target)
@@ -33,6 +33,6 @@ public class StatusEffect_AttackAdjustments : StatusEffectData
             target.temporaryPercentageStats.attack -= AttackAmount;
         else
             target.temporaryFlatStats.attack -= AttackAmount;
-        return true;
+        return false;
     }
 }
