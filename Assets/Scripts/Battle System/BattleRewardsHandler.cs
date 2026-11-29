@@ -138,7 +138,7 @@ public class BattleRewardsHandler : MonoBehaviour
         foreach(BattleRewardData rewardPool in rewards)
         {
             items.AddRange(rewardPool.rewardItems);
-            totalXP += rewardPool.rewardXP;
+            totalXP += rewardPool.XPreward;
             totalScraps += rewardPool.scrapsReward;
         }
 

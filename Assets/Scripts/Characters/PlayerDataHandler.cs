@@ -1,4 +1,5 @@
 using BattleSystem;
+using System.Collections.Generic;
 using System.IO;
 using UnityEditor;
 using UnityEngine;
@@ -87,15 +88,24 @@ namespace SaveSystem
             Character foundCharacter = currentPlayerData.characters.Find(x => x.characterName == character);
             if (foundCharacter == null)
                 return;
+            foundCharacter.stats.AddXP(xp);
 
-            if(foundCharacter.stats.AddXP(xp))
+            List<BattleSkills> unlockedSkills = new();
+            foreach (var x in CharacterReferenceConfig.Singleton.GetReference(foundCharacter.characterName).unlockableSkills)
             {
-                BattleSkills skill = CharacterReferenceConfig.Singleton.GetReference(foundCharacter.characterName).GetLevelUpSkill(foundCharacter.stats.playerLevel);
-                if (skill == null)
-                    return;
-                foundCharacter.AddNewMove(skill);
+                if (foundCharacter.stats.playerLevel >= x.level)
+                {
+                    unlockedSkills.Add(x.skill);
+                }
             }
-
+            foreach (BattleSkills skill in unlockedSkills)
+            {
+                if (!foundCharacter.moveSets.Contains(skill.skillName))
+                {
+                    NotificationPanel.Singleton.ShowNotification($"{foundCharacter.characterName} learned {skill.skillName}!");
+                    foundCharacter.AddNewMove(skill);
+                }
+            }
         }
         public void AddXPToPresentCharacters(int xp)
         {

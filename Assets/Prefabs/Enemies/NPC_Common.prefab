@@ -551,7 +551,7 @@ MonoBehaviour:
   enemyDatas:
   - Enemy: {fileID: 11400000, guid: 34bfc9a205fe56a4f8f2f7563f084d0c, type: 2}
     rewards:
-      rewardXP: 10
+      XPreward: 100
       rewardItems:
       - {fileID: 11400000, guid: 91bed03c488e35b4eb2409e3341ebc1f, type: 2}
       scrapsReward: 10

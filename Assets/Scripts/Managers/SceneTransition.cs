@@ -11,7 +11,7 @@ public class SceneTransition : MonoBehaviour
 
     [SerializeField] Image fadeImage;
     [SerializeField] float fadeDuration = 0.25f;
-    [SerializeField] float cameraSettleDelay = 0.2f;
+    float cameraSettleDelay = 0.25f;
 
 
     private void Awake()
@@ -29,31 +29,32 @@ public class SceneTransition : MonoBehaviour
         fadeImage.gameObject.SetActive(false);
     }
 
-    public void TransitionToScene(SceneAsset sceneAsset, int position, Vector2? customPosition = null)
+    public void TransitionToScene(string sceneName, int position, Vector2? customPosition = null)
     {
-        StartCoroutine(TransitionCoroutine(sceneAsset, position, customPosition));
+        StartCoroutine(TransitionCoroutine(sceneName, position, customPosition));
     }
 
-    private IEnumerator TransitionCoroutine(SceneAsset sceneAsset, int position, Vector2? customPosition = null)
+    private IEnumerator TransitionCoroutine(string sceneName, int position, Vector2? customPosition = null)
     {
         GameManager.Singleton.SetPlayState(GameManager.PlayState.Loading);
         fadeImage.gameObject.SetActive(true);
 
         yield return Fade(0f, 1f);
 
-        AsyncOperation loadOperation = SceneManager.LoadSceneAsync(sceneAsset.name);
+        AsyncOperation loadOperation = SceneManager.LoadSceneAsync(sceneName);
 
         while (!loadOperation.isDone)
         {
             yield return null;
         }
         yield return new WaitForEndOfFrame();
-        yield return new WaitForSecondsRealtime(cameraSettleDelay);
         if(customPosition != null)
             yield return SetupScene(customPosition.Value);
         else
             yield return SetupScene(position);
 
+        yield return new WaitForSecondsRealtime(cameraSettleDelay);
+        yield return new WaitForEndOfFrame();
         yield return Fade(1f, 0f);
 
         GameManager.Singleton.SetPlayState(GameManager.PlayState.Gameplay);

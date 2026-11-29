@@ -705,76 +705,112 @@ MonoBehaviour:
   scenes:
   - sceneId: 0
     target: {fileID: 102900000, guid: 0bfdaf40c0b6d104db81170434b352f7, type: 3}
+    targetScene: Scene 1 Lyka Interior
   - sceneId: 1
     target: {fileID: 102900000, guid: 247d87398a03c01478eb27963f0f1871, type: 3}
+    targetScene: Scene 1 Lyka House
   - sceneId: 2
     target: {fileID: 102900000, guid: bb83e59b1b889504c994b9a1a13b686b, type: 3}
+    targetScene: Scene 2 Forest Route 1
   - sceneId: 3
     target: {fileID: 102900000, guid: 3053dcd0447102f44aa05bf025076b1c, type: 3}
+    targetScene: Scene 3 Village
   - sceneId: 4
     target: {fileID: 102900000, guid: 635f38963f35e524899f638535ed6f4d, type: 3}
+    targetScene: Scene 4
   - sceneId: 5
     target: {fileID: 102900000, guid: d92dbcac5470a2543b97a145343cc91e, type: 3}
+    targetScene: Scene 5 Exit Village
   - sceneId: 6
     target: {fileID: 102900000, guid: 02fb05752c3733c44b89f06af7999e7f, type: 3}
+    targetScene: Scene 5 Chest
   - sceneId: 7
     target: {fileID: 102900000, guid: 434ffa1c1e6c9784288b8dcf264e1f7f, type: 3}
+    targetScene: Scene 6
   - sceneId: 8
     target: {fileID: 102900000, guid: c996401b5ec145b44b21d2c49a735c49, type: 3}
+    targetScene: Scene 7
   - sceneId: 9
     target: {fileID: 102900000, guid: 96548749aa8049b4b928a3fa77368bc7, type: 3}
+    targetScene: Scene 8
   - sceneId: 10
     target: {fileID: 102900000, guid: ece26d2337c573d4080cd11ee64efbec, type: 3}
+    targetScene: Scene 8 Chest
   - sceneId: 11
     target: {fileID: 102900000, guid: da52789eda694f041bb8fa73675f5808, type: 3}
+    targetScene: Scene 9
   - sceneId: 12
     target: {fileID: 102900000, guid: f704e52828660384d90c7ee65d787e06, type: 3}
+    targetScene: Scene 10
   - sceneId: 13
     target: {fileID: 102900000, guid: 144512b6d9745144e984c8878d65a025, type: 3}
+    targetScene: Scene 11
   - sceneId: 14
     target: {fileID: 102900000, guid: 349c9ddd01397b8479d425a0a2a8d508, type: 3}
+    targetScene: Scene 12
   - sceneId: 15
     target: {fileID: 102900000, guid: a6c8fa09589412f46a00bad70205deea, type: 3}
+    targetScene: Scene 13
   - sceneId: 16
     target: {fileID: 102900000, guid: 8ad97e67642190345833d639ae20e85e, type: 3}
+    targetScene: Scene 14
   - sceneId: 17
     target: {fileID: 102900000, guid: e77c1c4f56cc506498bb551903c31950, type: 3}
+    targetScene: Scene 15
   - sceneId: 18
     target: {fileID: 102900000, guid: d80abe1482c41f146a137f37fbfd778b, type: 3}
+    targetScene: Scene 16
   - sceneId: 19
     target: {fileID: 102900000, guid: 7058677bfe6d60243913749e646f1ef2, type: 3}
+    targetScene: Scene 17 Junkyard
   - sceneId: 20
     target: {fileID: 102900000, guid: 361daf13cbcfdbb4bbabcb905b7c9a09, type: 3}
+    targetScene: Scene 18 Junkyard
   - sceneId: 21
     target: {fileID: 102900000, guid: 2343c8f383898b544b2f4dd5e571087a, type: 3}
+    targetScene: Scene 19 Junkyard
   - sceneId: 22
     target: {fileID: 102900000, guid: 382acf6abf409274194899ba80ff2361, type: 3}
+    targetScene: Scene 20 Junkyard
   - sceneId: 23
     target: {fileID: 102900000, guid: a5e8ec82cb34e1b4d8d0e5908722dee2, type: 3}
+    targetScene: Scene 21 Junkyard
   - sceneId: 24
     target: {fileID: 102900000, guid: a846c4f7223e6344fa435ce975221f93, type: 3}
+    targetScene: Scene 22 Junkyard
   - sceneId: 25
     target: {fileID: 102900000, guid: 6f1a26e1738ee4e9ba236730bef2a48c, type: 3}
+    targetScene: Scene 22 Chest Junkyard
   - sceneId: 26
     target: {fileID: 102900000, guid: 607557c1401b7428e923d2667d82d4c3, type: 3}
+    targetScene: Scene 23 Junkyard
   - sceneId: 27
     target: {fileID: 102900000, guid: cddea27c52570452fa0a49486f5aecb1, type: 3}
+    targetScene: Scene 24 Junkyard
   - sceneId: 28
     target: {fileID: 102900000, guid: 9f539cf0ccd62824880fc806bf7b0edb, type: 3}
+    targetScene: Scene 25 City
   - sceneId: 29
     target: {fileID: 102900000, guid: 6eaa07e1796cd104085638fe312a1b44, type: 3}
+    targetScene: Scene 25 Chest 1
   - sceneId: 30
     target: {fileID: 102900000, guid: f5f247e3889258a46a11dcade8cdf972, type: 3}
+    targetScene: Scene 25 Chest 2
   - sceneId: 31
     target: {fileID: 102900000, guid: 21241f0cc7b03e84ab25fa28accecd3f, type: 3}
+    targetScene: Scene 26 City
   - sceneId: 32
     target: {fileID: 102900000, guid: c5f988384c9c24f4d8b3988877415804, type: 3}
+    targetScene: Scene 27 Building
   - sceneId: 33
     target: {fileID: 102900000, guid: 83a904dae40b2154793cfff76633a7c1, type: 3}
+    targetScene: Scene 28 Reception
   - sceneId: 34
     target: {fileID: 102900000, guid: 8e3bc34d1d0613f4e997c083133194de, type: 3}
+    targetScene: Scene 29 Elevator
   - sceneId: 35
     target: {fileID: 102900000, guid: 8e3bc34d1d0613f4e997c083133194de, type: 3}
+    targetScene: Scene 29 Elevator
 --- !u!1 &6939704286160997414
 GameObject:
   m_ObjectHideFlags: 0
@@ -897,37 +933,37 @@ MonoBehaviour:
     downedSprite: {fileID: 21300000, guid: 32832c75b9d0eee4c9dbebd2434dce55, type: 3}
     dialogueSprite: {fileID: 21300000, guid: b98fdb822f042f445a00cee772eb88d7, type: 3}
     unlockableSkills:
-    - skill: {fileID: 11400000, guid: 1a59b3b018b118a4db8fd7729f9d1708, type: 2}
+    - skill: {fileID: 11400000, guid: 880e6bbec7df01841b5e835cb254e253, type: 2}
       level: 5
-    - skill: {fileID: 0}
+    - skill: {fileID: 11400000, guid: 0136827d9eba5a04d9fdd86953d61889, type: 2}
       level: 10
-    - skill: {fileID: 0}
+    - skill: {fileID: 11400000, guid: 1a59b3b018b118a4db8fd7729f9d1708, type: 2}
       level: 15
-    - skill: {fileID: 0}
+    - skill: {fileID: 11400000, guid: 17ec6589a967d4a49b39c334f8fab4c0, type: 2}
       level: 20
   - characterName: Briar
     battleSprite: {fileID: 21300000, guid: b428e835f980fdc4aaf1c862c5d26ecc, type: 3}
     downedSprite: {fileID: 21300000, guid: e727c037f076fab4f9ad3658c17c3b4e, type: 3}
     dialogueSprite: {fileID: 21300000, guid: b98fdb822f042f445a00cee772eb88d7, type: 3}
     unlockableSkills:
-    - skill: {fileID: 0}
+    - skill: {fileID: 11400000, guid: b72a26d21d7a65c4382b879bcac1566b, type: 2}
       level: 5
-    - skill: {fileID: 0}
+    - skill: {fileID: 11400000, guid: 5659e8cf9d7c1dd439f6c918f033c975, type: 2}
       level: 10
-    - skill: {fileID: 0}
+    - skill: {fileID: 11400000, guid: 62a998b6bb93e464cbafa63abf5cab3a, type: 2}
       level: 15
-    - skill: {fileID: 0}
+    - skill: {fileID: 11400000, guid: dae5fe5a1032ec44f9dfd3632ddd9df4, type: 2}
       level: 20
   - characterName: AD4M
     battleSprite: {fileID: 21300000, guid: a08897b718864954d860cbe834f55436, type: 3}
     downedSprite: {fileID: 21300000, guid: d88a57e43b8bab04b8cd39ff18c4208c, type: 3}
     dialogueSprite: {fileID: 21300000, guid: 5e651398769878449b7a70c7aade6494, type: 3}
     unlockableSkills:
-    - skill: {fileID: 0}
+    - skill: {fileID: 11400000, guid: 92a52060d4b6f184daa373879b7b63ed, type: 2}
       level: 5
-    - skill: {fileID: 0}
+    - skill: {fileID: 11400000, guid: 04c9226f6141cc845b79a4128912db8e, type: 2}
       level: 10
-    - skill: {fileID: 0}
+    - skill: {fileID: 11400000, guid: ddabcd3bb6e1fa146baf30e5ef313d61, type: 2}
       level: 15
-    - skill: {fileID: 0}
+    - skill: {fileID: 11400000, guid: 226f786bc748bde4a94844b19bf7dda2, type: 2}
       level: 20

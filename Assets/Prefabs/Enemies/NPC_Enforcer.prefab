@@ -549,9 +549,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   enemyDatas:
-  - Enemy: {fileID: 11400000, guid: 9654fc86fedbd364da160c2150baff3c, type: 2}
+  - Enemy: {fileID: 11400000, guid: e4cca720c8c15e54a8949e4447a3c59c, type: 2}
     rewards:
-      rewardXP: 20
+      XPreward: 500
       rewardItems: []
       scrapsReward: 10
   canRunAway: 1

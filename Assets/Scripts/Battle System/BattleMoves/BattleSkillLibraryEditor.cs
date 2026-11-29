@@ -1,5 +1,6 @@
-using UnityEditor;
 using UnityEngine;
+#if UNITY_EDITOR
+using UnityEditor;
 
 [CustomEditor(typeof(BattleSkillLibrary))]
 public class BattleSkillLibraryEditor : Editor
@@ -19,3 +20,4 @@ public class BattleSkillLibraryEditor : Editor
         }
     }
 }
+#endif

@@ -15,7 +15,7 @@ namespace BattleUtils
     [System.Serializable]
     public class BattleRewardData
     {
-        public int rewardXP;
+        public int XPreward = 50;
         public ItemData[] rewardItems;
         public int scrapsReward;
     }

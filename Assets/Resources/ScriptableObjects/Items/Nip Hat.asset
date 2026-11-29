@@ -15,11 +15,11 @@ MonoBehaviour:
   itemType: 2
   itemName: Nip Hat
   itemDescription: This is a villager's hat.
-  valueInCoins: 10
+  sellValue: 0
+  buyValue: 0
   itemsImage: {fileID: 21300000, guid: 03c333e0c008c1741a2e62e2b1e49263, type: 3}
   amountOfAffect: 0
   affectType: 0
-  weaponDexterity: 0
+  weaponPower: 0
   armorDefence: 3
-  isStackable: 1
-  amount: 1
+  isStackable: 0

@@ -15,11 +15,11 @@ MonoBehaviour:
   itemType: 1
   itemName: Toy Sword
   itemDescription: A children's toy to play around.
-  valueInCoins: 15
+  sellValue: 0
+  buyValue: 0
   itemsImage: {fileID: 21300000, guid: c22f8b3868259d8429501bebcdf9f236, type: 3}
   amountOfAffect: 0
   affectType: 0
-  weaponDexterity: 5
+  weaponPower: 5
   armorDefence: 0
-  isStackable: 1
-  amount: 1
+  isStackable: 0

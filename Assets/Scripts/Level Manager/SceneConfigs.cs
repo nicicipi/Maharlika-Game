@@ -1,6 +1,5 @@
 using System;
 using System.Collections.Generic;
-using Unity.VisualScripting;
 using UnityEditor;
 using UnityEngine;
 
@@ -10,6 +9,16 @@ namespace Utilities
     {
         public static SceneConfigs Singleton;
         public List<SceneReference> scenes = new();
+        #if UNITY_EDITOR
+        [ContextMenu("SetupSceneReferences")]
+        public void SetupSceneReferences()
+        {
+            foreach (var scene in scenes)
+            {
+                scene.targetScene = scene.target.name;
+            }
+        }
+        #endif
         private void Awake()
         {
             Singleton = this;
@@ -17,14 +26,14 @@ namespace Utilities
     }
     public static class SceneConfigExtensions
     {
-        public static SceneAsset GetReference(this SceneEnum sceneID)
+        public static string GetReference(this SceneEnum sceneID)
         {
-            return SceneConfigs.Singleton.scenes.Find(x => x.sceneId == sceneID).target;
+            return SceneConfigs.Singleton.scenes.Find(x => x.sceneId == sceneID).targetScene;
         }
 
-        public static SceneAsset GetSceneAsset(this string givenName)
+        public static string GetSceneAsset(this string givenName)
         {
-            return SceneConfigs.Singleton.scenes.Find(x => x.target.name == givenName).target;
+            return SceneConfigs.Singleton.scenes.Find(x => x.targetScene == givenName).targetScene;
         }
     }
 
@@ -32,7 +41,10 @@ namespace Utilities
     public class SceneReference
     {
         public SceneEnum sceneId;
+        #if UNITY_EDITOR
         public SceneAsset target;
+        #endif
+        public string targetScene;
     }
     public enum SceneEnum
     {
