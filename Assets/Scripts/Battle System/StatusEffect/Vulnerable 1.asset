@@ -15,9 +15,10 @@ MonoBehaviour:
   effectName: Vulnerable 1
   description: Reduce the defense of the target.
   icon: {fileID: 0}
-  duration: 0.5
+  duration: 1
   statusEffectVFX: {fileID: 0}
   percent: 0
   DefenceAmount: -10
   color: {r: 0.443, g: 0.663, b: 0.749, a: 1}
   decription: is vulnerable!
+  followupDescription: is vulnerable!

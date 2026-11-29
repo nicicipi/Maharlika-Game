@@ -61,7 +61,7 @@ namespace BattleSystem
         public int value;
         public override IEnumerator ApplyActionToTarget(BattleCharacters source, BattleCharacters target)
         {
-            source.ModifySP(value);
+            target.ModifySP(value);
             BattleManager.instance._characterStatsPanel.UpdateSPValues();
             yield return null;
         }
@@ -83,15 +83,11 @@ namespace BattleSystem
         public override IEnumerator ApplyActionToTarget(BattleCharacters source, BattleCharacters target)
         {
             // if source has multiplier, apply it to damageValue
-            int finalDamage = damageValue;
-            if (source != null) 
-            { 
-                finalDamage += source.WeaponPower + source.Attack;
-            }
+            float finalDamage = source.WeaponPower + source.Attack + damageValue;
             source.SpawnVFX(actionVFX, 1.2f);
             source.SpawnVFX(actionVFX, 1.2f);
             source.SpawnVFX(actionVFX, 1.2f);
-            source.TakeDamage(finalDamage, Color.red);
+            source.TakeDamage((int)finalDamage, Color.red);
             Debug.Log($"{source.CharacterName} attacks {target.CharacterName} for {finalDamage} damage");
             yield return new WaitForSeconds(actionDuration);
         }

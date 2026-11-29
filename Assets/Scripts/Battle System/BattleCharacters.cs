@@ -56,11 +56,19 @@ public class BattleCharacters : MonoBehaviour
     private Coroutine _flickerColorRoutine;
     private Coroutine _flickerScaleRoutine;
     private Coroutine _blockRoutine;
+    private Animator _animator;
 
     private void Awake()
     {
-        _spriteRenderer = GetComponent<SpriteRenderer>();
-        _initialLocalPosition = transform.localPosition;
+        if(_spriteRenderer == null)
+            _spriteRenderer = GetComponent<SpriteRenderer>();
+        _animator = GetComponent<Animator>();
+        _initialLocalPosition = _spriteRenderer.transform.localPosition;
+    }
+    public void TriggerAnimation(string animation)
+    {
+        if(_animator != null)
+            _animator.SetTrigger(animation);
     }
     #region Setup
     public void SetupCharacter(Character characterData, List<BattleSkills> moves, bool isPlayer, Sprite battleSprite, Sprite deadSprite) 
@@ -154,7 +162,7 @@ public class BattleCharacters : MonoBehaviour
             float offsetX = Mathf.Sin(phase) * jitterMagnitudeX;
             float offsetY = Mathf.Abs(Mathf.Sin(phase)) * jitterMagnitudeY;
 
-            transform.localPosition = _initialLocalPosition + new Vector3(offsetX, offsetY, 0f);
+            _spriteRenderer.transform.localPosition = _initialLocalPosition + new Vector3(offsetX, offsetY, 0f);
             
             float flash = Mathf.PingPong(elapsed * colorFlashFrequency, 1f); // 0..1..0
             Color flashColor = Color.Lerp(Color.white, Color.black, flash);
@@ -166,14 +174,14 @@ public class BattleCharacters : MonoBehaviour
             yield return null;
         }
 
-        transform.localPosition = _initialLocalPosition;
+        _spriteRenderer.transform.localPosition = _initialLocalPosition;
 
         if (_spriteRenderer != null)
         {
             Color fadeStart = _spriteRenderer.color;
             elapsed = 0f;
 
-            Vector3 startPos = transform.localPosition;
+            Vector3 startPos = _spriteRenderer.transform.localPosition;
             Vector3 targetPos = startPos + Vector3.down * fallDistance;
 
             while (elapsed < fadeDuration)
@@ -182,14 +190,14 @@ public class BattleCharacters : MonoBehaviour
                 float a = Mathf.Lerp(fadeStart.a, 0f, t);
                 _spriteRenderer.color = new Color(fadeStart.r, fadeStart.g, fadeStart.b, a);
 
-                transform.localPosition = Vector3.Lerp(startPos, targetPos, t);
+                _spriteRenderer.transform.localPosition = Vector3.Lerp(startPos, targetPos, t);
 
                 elapsed += Time.deltaTime;
                 yield return null;
             }
 
             _spriteRenderer.color = new Color(fadeStart.r, fadeStart.g, fadeStart.b, 0f);
-            transform.localPosition = targetPos;
+            _spriteRenderer.transform.localPosition = targetPos;
         }
         gameObject.SetActive(false);
         _spriteRenderer.color = Color.white;
@@ -251,7 +259,7 @@ public class BattleCharacters : MonoBehaviour
             float offsetX = Mathf.Sin(phase) * jitterMagnitudeX;
             float offsetY = Mathf.Abs(Mathf.Sin(phase)) * jitterMagnitudeY;
 
-            transform.localPosition = _initialLocalPosition + new Vector3(offsetX, offsetY, 0f);
+            _spriteRenderer.transform.localPosition = _initialLocalPosition + new Vector3(offsetX, offsetY, 0f);
             elapsed += Time.deltaTime;
             yield return null;
         }
@@ -259,10 +267,9 @@ public class BattleCharacters : MonoBehaviour
     private IEnumerator HealRoutine(float duration)
     {
         Vector3 originalScale = isPlayer ? Vector3.one * 2f : Vector3.one;
-        Color originalColor = transform.GetComponent<SpriteRenderer>().color;
+        Color originalColor = _spriteRenderer.color;
         Color healColor = Color.green;
 
-        SpriteRenderer spriteRenderer = transform.GetComponent<SpriteRenderer>();
 
         Vector3 squishScale = new(originalScale.x * 1.5f, originalScale.y * 0.8f, originalScale.z);
         Vector3 stretchScale = new(originalScale.x * 0.8f, originalScale.y * 1.2f, originalScale.z);
@@ -278,14 +285,14 @@ public class BattleCharacters : MonoBehaviour
             else
                 transform.localScale = Vector3.Lerp(stretchScale, originalScale, (t - 0.5f) * 2f);
 
-            spriteRenderer.color = Color.Lerp(healColor, originalColor, t);
+            _spriteRenderer.color = Color.Lerp(healColor, originalColor, t);
 
             elapsed += Time.deltaTime;
             yield return null;
         }
 
-        transform.localScale = originalScale;
-        spriteRenderer.color = originalColor;
+        _spriteRenderer.transform.localScale = originalScale;
+        _spriteRenderer.color = originalColor;
     }
     private IEnumerator FlickerColorRoutine(Color color, float duration, int pingpong)
     {
@@ -319,23 +326,48 @@ public class BattleCharacters : MonoBehaviour
             float t = elapsed / duration;
 
             if (t < 0.5f)
-                transform.localScale = Vector3.Lerp(squishScale, stretchScale, t * 2f);
+                _spriteRenderer.transform.localScale = Vector3.Lerp(squishScale, stretchScale, t * 2f);
             else
-                transform.localScale = Vector3.Lerp(stretchScale, originalScale, (t - 0.5f) * 2f);
+                _spriteRenderer.transform.localScale = Vector3.Lerp(stretchScale, originalScale, (t - 0.5f) * 2f);
 
             elapsed += Time.deltaTime;
             yield return null;
         }
-        transform.localScale = originalScale;
+        _spriteRenderer.transform.localScale = originalScale;
 
     }
     public void SelectCharacter(bool triggerSelect)
     {
         _spriteRenderer.material = triggerSelect ? selectedMaterial : normalMaterial;
+
+        if (_materialRoutine != null)
+        {
+            StopCoroutine(_materialRoutine);
+            _materialRoutine = null;
+        }
+
+        if (triggerSelect)
+        {
+            _materialRoutine = StartCoroutine(MaterialRoutine());
+        }
+    }
+    Coroutine _materialRoutine;
+
+    private IEnumerator MaterialRoutine()
+    {
+        float currentFloat = 1f;
+        float speed = 2f;
+        float targetSize = 4f;
+        while (true)
+        {
+            currentFloat = Mathf.Lerp(1f, targetSize, Mathf.Abs(Mathf.Sin((Time.time * speed))) );
+            _spriteRenderer.material.SetFloat("_OutlineSize", currentFloat);
+            yield return null;
+        }
     }
     private void DisplayNumberText(int amount, Color color)
     {
-        CharacterDamageGUI characterDamageText = Instantiate(BattleManager.instance.characterDamageText, transform.position, Quaternion.identity);
+        CharacterDamageGUI characterDamageText = Instantiate(BattleManager.instance.characterDamageText, _spriteRenderer.transform.position, Quaternion.identity);
         characterDamageText.SetText(amount);
         characterDamageText.SetColor(color);
         characterDamageText.SetRandomPosition();
@@ -344,7 +376,7 @@ public class BattleCharacters : MonoBehaviour
     {
         if (vfxObject == null)
             return;
-        GameObject newObject = Instantiate(vfxObject, transform.position, transform.rotation);
+        GameObject newObject = Instantiate(vfxObject, _spriteRenderer.transform.position, transform.rotation);
         newObject.transform.position += new Vector3(RandomRange() * randomOffsetMultiplier, RandomRange() * randomOffsetMultiplier, 0);
         Debug.Log("Applying impact effect: " + newObject.name);
     }
@@ -381,6 +413,20 @@ public class BattleCharacters : MonoBehaviour
             KillCharacter();
         RefreshSlider();
     }
+    public void TakeTrueDamage(int damage, Color color, bool flicker = true)
+    {
+        int finalDamage = TakeDamageWithoutMitigation(damage);
+        DisplayNumberText(finalDamage, Color.red);
+        if (isPlayer)
+            BattleManager.instance.ShakeCamera();
+        if (flicker)
+            FlickerColor(color, 0.25f, 1);
+        StartCoroutine(ShakeCharacter());
+        _onTakeDamageAction?.Invoke();
+        if (GetHPValues().current <= 0f)
+            KillCharacter();
+        RefreshSlider();
+    }
     public void TakeHealing(int amount)
     {
         DisplayNumberText(amount, new Color(0.65f, 1f, 0f, 1f));
@@ -404,26 +450,14 @@ public class BattleCharacters : MonoBehaviour
             return;
         }
 
-        if (isPlayer)
-        {
-            _spriteRenderer.sprite = deathSprite;
-            if (deathParticles)
-                Instantiate(deathParticles, transform.position, transform.rotation);
-        }
-        else
-        {
-            StartCoroutine(EnemyDeathSequence());
+        StartCoroutine(EnemyDeathSequence());
 
-        }
         isDead = true;
         _onDeathAction?.Invoke();
     }
 
     public void AddStatusEffect(StatusEffectData effect, int duration)
     {
-        if (_activeStatusEffects.Exists(x => x.data == effect))
-            return;
-
         ActiveStatusEffect newEffect = _activeStatusEffects.FirstOrDefault(x => x.data.effectName == effect.effectName);
 
         if(newEffect == null)
@@ -505,16 +539,26 @@ public class BattleCharacters : MonoBehaviour
     {
         return (_characterData.stats.currentStamina, _characterData.stats.maxStamina);
     }
-    public int TakeDamageWithMitigation(int damage) 
+    public int TakeDamageWithMitigation(int damage)
     {
-        int blockedDamage = blockAmount - damage;
-        ModifyBlock(-damage);
-        int finalDamage = Defence - ArmorDefence - blockedDamage; 
+        int blockedDamage = Mathf.Min(blockAmount, damage);
+        ModifyBlock(-blockedDamage);
+
+        int remainingDamage = damage - blockedDamage;
+        int finalDamage = remainingDamage - Defence - ArmorDefence;
+
         finalDamage = ClampToPositives(finalDamage);
         ModifyHP(-finalDamage);
 
         return finalDamage;
-    } 
+    }
+    public int TakeDamageWithoutMitigation(int damage)
+    {
+        damage = ClampToPositives(damage);
+        ModifyHP(-damage);
+
+        return damage;
+    }
     public void ModifyHP(int amount) => _characterData.stats.ModifyHP(amount);
     public void ModifySP(int sp) => _characterData.stats.AddSP(sp);
     public void UseItem(ItemData data) => _characterData.stats.UseItemOnCharacter(data);

@@ -1310,8 +1310,28 @@ PrefabInstance:
       value: NPC_Robbie
       objectReference: {fileID: 0}
     - target: {fileID: 6950921848870932604, guid: dc03846df944e484a905edd5de556715, type: 3}
+      propertyPath: enemyDatas.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6950921848870932604, guid: dc03846df944e484a905edd5de556715, type: 3}
+      propertyPath: enemyDatas.Array.data[0].Enemy
+      value: 
+      objectReference: {fileID: 11400000, guid: 34bfc9a205fe56a4f8f2f7563f084d0c, type: 2}
+    - target: {fileID: 6950921848870932604, guid: dc03846df944e484a905edd5de556715, type: 3}
+      propertyPath: enemyDatas.Array.data[1].Enemy
+      value: 
+      objectReference: {fileID: 11400000, guid: 41ccf58d57e03c44f8455e55f4fff9e9, type: 2}
+    - target: {fileID: 6950921848870932604, guid: dc03846df944e484a905edd5de556715, type: 3}
+      propertyPath: enemyDatas.Array.data[1].rewards.XPreward
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 6950921848870932604, guid: dc03846df944e484a905edd5de556715, type: 3}
       propertyPath: OnDefeat.m_PersistentCalls.m_Calls.Array.size
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6950921848870932604, guid: dc03846df944e484a905edd5de556715, type: 3}
+      propertyPath: enemyDatas.Array.data[1].rewards.scrapsReward
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 6950921848870932604, guid: dc03846df944e484a905edd5de556715, type: 3}
       propertyPath: OnDefeat.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
@@ -1322,6 +1342,14 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6950921848870932604, guid: dc03846df944e484a905edd5de556715, type: 3}
+      propertyPath: enemyDatas.Array.data[0].rewards.rewardItems.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6950921848870932604, guid: dc03846df944e484a905edd5de556715, type: 3}
+      propertyPath: enemyDatas.Array.data[1].rewards.rewardItems.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6950921848870932604, guid: dc03846df944e484a905edd5de556715, type: 3}
       propertyPath: OnDefeat.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 583398921}
@@ -1329,6 +1357,10 @@ PrefabInstance:
       propertyPath: OnDefeat.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 899019659}
+    - target: {fileID: 6950921848870932604, guid: dc03846df944e484a905edd5de556715, type: 3}
+      propertyPath: enemyDatas.Array.data[1].rewards.rewardItems.Array.data[0]
+      value: 
+      objectReference: {fileID: 11400000, guid: 91bed03c488e35b4eb2409e3341ebc1f, type: 2}
     - target: {fileID: 6950921848870932604, guid: dc03846df944e484a905edd5de556715, type: 3}
       propertyPath: OnDefeat.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
       value: 2
@@ -1980,6 +2012,7 @@ GameObject:
   - component: {fileID: 826506763}
   - component: {fileID: 826506765}
   - component: {fileID: 826506764}
+  - component: {fileID: 826506766}
   m_Layer: 0
   m_Name: Collider
   m_TagString: Untagged
@@ -2292,6 +2325,18 @@ MonoBehaviour:
     onDialogueEnded:
       m_PersistentCalls:
         m_Calls:
+        - m_Target: {fileID: 826506766}
+          m_TargetAssemblyTypeName: ItemDataHandler, Assembly-CSharp
+          m_MethodName: AddItem
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: walkAway
+            m_BoolArgument: 0
+          m_CallState: 2
         - m_Target: {fileID: 226888666}
           m_TargetAssemblyTypeName: NpcWalkAway, Assembly-CSharp
           m_MethodName: WalkAway
@@ -2400,6 +2445,31 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 2.8955445, y: 2.9840841}
   m_EdgeRadius: 0
+--- !u!114 &826506766
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 826506762}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5011dc3ce54d5e4a819d8f2f12b5b1b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  announce: 1
+  itemReference:
+  - itemData: {fileID: 11400000, guid: bde2f769e5b6827438b52b21a70ba174, type: 2}
+    amount: 1
+  OnSuccessfulAdd:
+    m_PersistentCalls:
+      m_Calls: []
+  OnSuccessfulRemove:
+    m_PersistentCalls:
+      m_Calls: []
+  OnFailRemove:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &888239223
 GameObject:
   m_ObjectHideFlags: 0
@@ -3524,7 +3594,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.x
-      value: 0.12464589
+      value: 0.12482066
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.y
@@ -3532,11 +3602,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.width
-      value: 0.74976397
+      value: 0.7498805
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.height
-      value: 0.99999994
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1057408949745242136, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_Enabled

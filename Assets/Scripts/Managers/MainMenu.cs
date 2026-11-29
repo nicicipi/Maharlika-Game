@@ -9,7 +9,10 @@ public class MainMenu : MonoBehaviour
 {
     [SerializeField] GameObject LoadGameScreen;
     [SerializeField] float waitToLoadTime;
-
+    private void Start()
+    {
+        AudioManager.instance.PlayBackgroundMusic(5);
+    }
     public void NewGameButton()
     {
         GameManager.Singleton.StartNewGame();

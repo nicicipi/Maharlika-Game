@@ -809,11 +809,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1647494310855884349, guid: ae9b1fcdab26cf248aa709a339c1b16c, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.39238343
+      value: 0.22
       objectReference: {fileID: 0}
     - target: {fileID: 1647494310855884349, guid: ae9b1fcdab26cf248aa709a339c1b16c, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -13.05897
+      value: -12.04
       objectReference: {fileID: 0}
     - target: {fileID: 1647494310855884349, guid: ae9b1fcdab26cf248aa709a339c1b16c, type: 3}
       propertyPath: m_LocalPosition.z
@@ -850,6 +850,22 @@ PrefabInstance:
     - target: {fileID: 4829015032231721720, guid: ae9b1fcdab26cf248aa709a339c1b16c, type: 3}
       propertyPath: m_Name
       value: NPC_Enforcer
+      objectReference: {fileID: 0}
+    - target: {fileID: 6950921848870932604, guid: ae9b1fcdab26cf248aa709a339c1b16c, type: 3}
+      propertyPath: enemyDatas.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6950921848870932604, guid: ae9b1fcdab26cf248aa709a339c1b16c, type: 3}
+      propertyPath: enemyDatas.Array.data[1].Enemy
+      value: 
+      objectReference: {fileID: 11400000, guid: e4cca720c8c15e54a8949e4447a3c59c, type: 2}
+    - target: {fileID: 6950921848870932604, guid: ae9b1fcdab26cf248aa709a339c1b16c, type: 3}
+      propertyPath: enemyDatas.Array.data[1].rewards.XPreward
+      value: 500
+      objectReference: {fileID: 0}
+    - target: {fileID: 6950921848870932604, guid: ae9b1fcdab26cf248aa709a339c1b16c, type: 3}
+      propertyPath: enemyDatas.Array.data[1].rewards.scrapsReward
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -922,7 +938,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.x
-      value: 0.12464589
+      value: 0.12537314
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.y
@@ -930,7 +946,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.width
-      value: 0.74976397
+      value: 0.7482587
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.height

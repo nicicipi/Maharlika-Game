@@ -59,6 +59,7 @@ public class BattleRewardsHandler : MonoBehaviour
     }
     public void DisplayMessages()
     {
+        GameManager.Singleton.SetGameState(GameManager.GameState.Cutscene);
         rewardPanel.SetActive(true);
         DisplayCurrentMessage();
         PlayRewardSFX();
@@ -202,6 +203,7 @@ public class BattleRewardsHandler : MonoBehaviour
 
         isTyping = false;
         rewardPanel.SetActive(false);
+        GameManager.Singleton.SetGameState(GameManager.GameState.Roaming);
 
         if (markQuestComplete)
         {

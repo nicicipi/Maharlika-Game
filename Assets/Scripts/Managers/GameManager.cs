@@ -1,7 +1,6 @@
 using SaveSystem;
 using System.Collections;
 using TMPro;
-using UnityEditor;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using Utilities;
@@ -64,6 +63,7 @@ public class GameManager : MonoBehaviour
             LoadLastSave();
         }
     }
+    
     public void SetAsCurrentPlayer(GameObject newPlayer)
     {
         currentPlayer = newPlayer.GetComponent<Player>();

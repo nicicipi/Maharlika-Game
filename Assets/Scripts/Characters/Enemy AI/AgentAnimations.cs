@@ -18,11 +18,9 @@ public class AgentAnimations : MonoBehaviour
     private Animator animator;  
     private bool hasNoticedPlayer;
     private Transform target;
-
     private void Awake()
     {
         animator = GetComponent<Animator>();
-
         if (visualTransform == null)
         {
             visualTransform = transform;
@@ -70,6 +68,7 @@ public class AgentAnimations : MonoBehaviour
         {
             // Player is to the left.
             SetVisualYRotation(facingLeftYRotation);
+
         }
     }
 

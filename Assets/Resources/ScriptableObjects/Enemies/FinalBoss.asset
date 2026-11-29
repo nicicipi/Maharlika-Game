@@ -35,6 +35,12 @@ MonoBehaviour:
       armorDefence: 0
     moveSets: []
   battleMoves:
-  - {fileID: 11400000, guid: c8588a414ead06645b2bb41f72168b18, type: 2}
+  - {fileID: 11400000, guid: 9d3ecb4ecf72bcc4f8d7a58fb27edef3, type: 2}
+  - {fileID: 11400000, guid: 9d3ecb4ecf72bcc4f8d7a58fb27edef3, type: 2}
+  - {fileID: 11400000, guid: 226f786bc748bde4a94844b19bf7dda2, type: 2}
+  - {fileID: 11400000, guid: ddabcd3bb6e1fa146baf30e5ef313d61, type: 2}
+  - {fileID: 11400000, guid: 9d3ecb4ecf72bcc4f8d7a58fb27edef3, type: 2}
+  - {fileID: 11400000, guid: 9d3ecb4ecf72bcc4f8d7a58fb27edef3, type: 2}
+  - {fileID: 11400000, guid: 17ec6589a967d4a49b39c334f8fab4c0, type: 2}
   normalSprite: {fileID: 21300000, guid: 05d91e60a9bbefc449a15662a6b2bf66, type: 3}
   deathSprite: {fileID: 21300000, guid: 05d91e60a9bbefc449a15662a6b2bf66, type: 3}

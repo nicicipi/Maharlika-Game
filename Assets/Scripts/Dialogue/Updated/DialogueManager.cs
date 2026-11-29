@@ -78,6 +78,7 @@ public class DialogueManager : MonoBehaviour
             Debug.LogError("DialogueManager: Dialogue data is missing.");
             return;
         }
+        gameObject.SetActive(true);
         _onDialogueEnd = OnDialogueEnd;
         _onEndGameState = onEndState;
         GameManager.Singleton.SetGameState(GameState.Dialogue);

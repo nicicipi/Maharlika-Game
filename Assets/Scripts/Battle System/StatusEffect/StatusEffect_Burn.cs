@@ -32,7 +32,7 @@ public class StatusEffect_Burn : StatusEffectData
             target.SpawnVFX(statusEffectVFX, 1.1f);
             target.SpawnVFX(statusEffectVFX, 1.1f);
         }
-        target.TakeDamage(damagePerTurn, new Color(1f, 0.5f, 0f, 1f), false);
+        target.TakeTrueDamage(damagePerTurn, new Color(1f, 0.5f, 0f, 1f), false);
         target.FlickerColor(new Color(1f, 0.5f, 0f, 1f), duration, 3);
 
     }

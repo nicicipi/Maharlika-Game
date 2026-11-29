@@ -88,7 +88,10 @@ namespace SaveSystem
             Character foundCharacter = currentPlayerData.characters.Find(x => x.characterName == character);
             if (foundCharacter == null)
                 return;
-            foundCharacter.stats.AddXP(xp);
+            if(foundCharacter.stats.AddXP(xp))
+            {
+                NotificationPanel.Singleton.ShowNotification($"{foundCharacter.characterName} leveled up to {foundCharacter.stats.playerLevel}!");
+            }
 
             List<BattleSkills> unlockedSkills = new();
             foreach (var x in CharacterReferenceConfig.Singleton.GetReference(foundCharacter.characterName).unlockableSkills)

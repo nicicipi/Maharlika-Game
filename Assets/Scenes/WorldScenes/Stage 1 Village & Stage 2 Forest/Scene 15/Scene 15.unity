@@ -663,7 +663,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.x
-      value: 0.013140604
+      value: 0.12537314
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.y
@@ -671,11 +671,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.width
-      value: 0.97415686
+      value: 0.7482587
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.height
-      value: 1
+      value: 0.99999994
       objectReference: {fileID: 0}
     - target: {fileID: 1608576437782023635, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1221,6 +1221,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1362143265337886429, guid: d2c6d1757032f13489847f64074a2eb0, type: 3}
+      propertyPath: shopKeepersItemsForSale.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1362143265337886429, guid: d2c6d1757032f13489847f64074a2eb0, type: 3}
+      propertyPath: shopKeepersItemsForSale.Array.data[0]
+      value: 
+      objectReference: {fileID: 11400000, guid: 06696a2858d99044dac678ddebced372, type: 2}
+    - target: {fileID: 1362143265337886429, guid: d2c6d1757032f13489847f64074a2eb0, type: 3}
+      propertyPath: shopKeepersItemsForSale.Array.data[1]
+      value: 
+      objectReference: {fileID: 11400000, guid: dd7ef1c2fcb7e1c45b7be939747cd1c8, type: 2}
+    - target: {fileID: 1362143265337886429, guid: d2c6d1757032f13489847f64074a2eb0, type: 3}
+      propertyPath: shopKeepersItemsForSale.Array.data[2]
+      value: 
+      objectReference: {fileID: 11400000, guid: 8e55b830cfe761f4683228f3d4e4b6d8, type: 2}
+    - target: {fileID: 1362143265337886429, guid: d2c6d1757032f13489847f64074a2eb0, type: 3}
+      propertyPath: shopKeepersItemsForSale.Array.data[3]
+      value: 
+      objectReference: {fileID: 11400000, guid: f6f85f67069d0fa4b8153940cf9cda86, type: 2}
     - target: {fileID: 3697939699636100622, guid: d2c6d1757032f13489847f64074a2eb0, type: 3}
       propertyPath: m_Color.a
       value: 0

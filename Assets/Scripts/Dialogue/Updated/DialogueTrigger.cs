@@ -100,6 +100,9 @@ public class DialogueTrigger : MonoBehaviour
         if (!triggerOnEnter)
             return;
 
+        if (GameManager.Singleton.CurrentGameState != GameManager.GameState.Roaming)
+            return;
+
         if (collision.CompareTag("Player"))
         {
             TriggerDialogue();

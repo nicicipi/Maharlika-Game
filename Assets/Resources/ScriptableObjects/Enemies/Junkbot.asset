@@ -37,6 +37,7 @@ MonoBehaviour:
   battleMoves:
   - {fileID: 11400000, guid: 9d3ecb4ecf72bcc4f8d7a58fb27edef3, type: 2}
   - {fileID: 11400000, guid: 9d3ecb4ecf72bcc4f8d7a58fb27edef3, type: 2}
+  - {fileID: 11400000, guid: 9d3ecb4ecf72bcc4f8d7a58fb27edef3, type: 2}
   - {fileID: 11400000, guid: cb326a73b3cfe704c96c334643cd5cad, type: 2}
   normalSprite: {fileID: 21300000, guid: 91f0e9fa62e967b4bb3ed1a6e863008f, type: 3}
   deathSprite: {fileID: 21300000, guid: 91f0e9fa62e967b4bb3ed1a6e863008f, type: 3}

@@ -9,6 +9,7 @@ public class StatusEffect_DefenceAdjustments : StatusEffectData
     public int DefenceAmount;
     public Color color = new Color(0.443f, 0.663f, 0.749f);
     public string decription;
+    public string followupDescription;
 
     public override void ApplyStatusEffect(BattleCharacters target)
     {
@@ -23,7 +24,8 @@ public class StatusEffect_DefenceAdjustments : StatusEffectData
 
     public override bool OnTurnStart(BattleCharacters target)
     {
-        target.FlickerColor(color, duration, 2);
+        NotificationPanel.Singleton.ShowNotification($"{target.CharacterName} " + followupDescription);
+        target.FlickerColor(color, duration, 1);
         return true;
     }
 

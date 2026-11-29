@@ -274,7 +274,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.x
-      value: 0.12464589
+      value: 0.12537314
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.y
@@ -282,7 +282,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.width
-      value: 0.74976397
+      value: 0.7482587
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.height
@@ -490,9 +490,33 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 738889661371140490, guid: 9be80ef4b5bdfff4caff5ccf8aee5037, type: 3}
+      propertyPath: itemReference.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 738889661371140490, guid: 9be80ef4b5bdfff4caff5ccf8aee5037, type: 3}
+      propertyPath: itemReference.Array.data[0].amount
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 738889661371140490, guid: 9be80ef4b5bdfff4caff5ccf8aee5037, type: 3}
+      propertyPath: itemReference.Array.data[1].amount
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 738889661371140490, guid: 9be80ef4b5bdfff4caff5ccf8aee5037, type: 3}
+      propertyPath: itemReference.Array.data[1].itemData
+      value: 
+      objectReference: {fileID: 11400000, guid: 6dfec6893b324c447a763b8b60a5e6f6, type: 2}
     - target: {fileID: 3561256463016599207, guid: 9be80ef4b5bdfff4caff5ccf8aee5037, type: 3}
       propertyPath: m_Name
       value: Chest
+      objectReference: {fileID: 0}
+    - target: {fileID: 3561256463016599207, guid: 9be80ef4b5bdfff4caff5ccf8aee5037, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6091203550261050788, guid: 9be80ef4b5bdfff4caff5ccf8aee5037, type: 3}
+      propertyPath: saveID
+      value: e6740559-8f1c-4eb1-9a48-35422b371b4c
       objectReference: {fileID: 0}
     - target: {fileID: 6653426967781938079, guid: 9be80ef4b5bdfff4caff5ccf8aee5037, type: 3}
       propertyPath: m_LocalPosition.x

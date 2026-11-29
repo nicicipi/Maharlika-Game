@@ -930,7 +930,7 @@ MonoBehaviour:
   _characterReferences:
   - characterName: Lyka
     battleSprite: {fileID: 21300000, guid: 6b94285f083ab4044a5ce774f4ecfc24, type: 3}
-    downedSprite: {fileID: 21300000, guid: 32832c75b9d0eee4c9dbebd2434dce55, type: 3}
+    downedSprite: {fileID: 21300000, guid: f37c7b6be027e0646bc6458f9565a742, type: 3}
     dialogueSprite: {fileID: 21300000, guid: b98fdb822f042f445a00cee772eb88d7, type: 3}
     unlockableSkills:
     - skill: {fileID: 11400000, guid: 880e6bbec7df01841b5e835cb254e253, type: 2}
@@ -943,7 +943,7 @@ MonoBehaviour:
       level: 20
   - characterName: Briar
     battleSprite: {fileID: 21300000, guid: b428e835f980fdc4aaf1c862c5d26ecc, type: 3}
-    downedSprite: {fileID: 21300000, guid: e727c037f076fab4f9ad3658c17c3b4e, type: 3}
+    downedSprite: {fileID: 21300000, guid: ce65d464256f273418d39f482b90a94c, type: 3}
     dialogueSprite: {fileID: 21300000, guid: b98fdb822f042f445a00cee772eb88d7, type: 3}
     unlockableSkills:
     - skill: {fileID: 11400000, guid: b72a26d21d7a65c4382b879bcac1566b, type: 2}
@@ -956,7 +956,7 @@ MonoBehaviour:
       level: 20
   - characterName: AD4M
     battleSprite: {fileID: 21300000, guid: a08897b718864954d860cbe834f55436, type: 3}
-    downedSprite: {fileID: 21300000, guid: d88a57e43b8bab04b8cd39ff18c4208c, type: 3}
+    downedSprite: {fileID: 21300000, guid: 77dc64fabfca7ff478750e1c020ca00c, type: 3}
     dialogueSprite: {fileID: 21300000, guid: 5e651398769878449b7a70c7aade6494, type: 3}
     unlockableSkills:
     - skill: {fileID: 11400000, guid: 92a52060d4b6f184daa373879b7b63ed, type: 2}

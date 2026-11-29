@@ -127,14 +127,14 @@ public class PlayerStats : MonoBehaviour
     {
         equippedWeapon = weaponToEquip;
         equippedWeaponName = equippedWeapon.itemName; 
-        weaponPower = equippedWeapon.weaponPower;
+        weaponPower = (int)equippedWeapon.modifiers.weaponPower;
     }
 
     public void EquipArmor(ItemData armorToEquip)
     {
         equippedArmor = armorToEquip;
         equippedArmorName = equippedArmor.itemName; 
-        armorDefence = equippedArmor.armorDefence;
+        armorDefence = (int)equippedArmor.modifiers.armorDefence;
     }
 
     public void ResetToNewGameDefaults()

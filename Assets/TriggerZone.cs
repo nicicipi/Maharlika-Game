@@ -15,8 +15,25 @@ public class TriggerZone : MonoBehaviour
     public UnityEvent onTriggerEnter;
     public UnityEvent onTriggerExit;
 
+    public UnityEvent onAwake;
+    public UnityEvent onEnable;
+    public UnityEvent onStart;
+
     private bool _alreadyEntered = false;
-    
+
+    private void Awake()
+    {
+        onAwake?.Invoke();
+    }
+    private void OnEnable()
+    {
+        onEnable?.Invoke();
+    }
+    private void Start()
+    {
+        onStart?.Invoke();
+    }
+
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (GameManager.Singleton.CurrentGameState != GameManager.GameState.Roaming)

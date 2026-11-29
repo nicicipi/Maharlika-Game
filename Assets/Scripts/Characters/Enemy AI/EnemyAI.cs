@@ -24,7 +24,12 @@ public class EnemyAI : MonoBehaviour
     public UnityEvent<Vector2> OnPointerInput = new();
 
     [SerializeField] private float startMovementDelay = 1f;
-   
+    private SpriteRenderer _spriteRenderer;
+    private void Awake()
+    {
+
+        _spriteRenderer = GetComponent<SpriteRenderer>();
+    }
     private void OnEnable()
     {
         StartCoroutine(AIBehaviour());
@@ -43,11 +48,6 @@ public class EnemyAI : MonoBehaviour
                 detector.Detect(aiData);
             }
         }
-    }
-
-    private void Update()
-    {
-        
     }
     IEnumerator AIBehaviour()
     {
@@ -88,6 +88,7 @@ public class EnemyAI : MonoBehaviour
             {
                 OnPointerInput?.Invoke(aiData.currentTarget.position);
                 OnMovementInput?.Invoke(movementInput);
+                _spriteRenderer.flipX = movementInput.x > 0;
             }
         }
     }

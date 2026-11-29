@@ -635,7 +635,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.x
-      value: 0.12464589
+      value: 0.12537314
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.y
@@ -643,7 +643,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.width
-      value: 0.74976397
+      value: 0.7482587
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.height
@@ -1459,6 +1459,42 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1362143265337886429, guid: d2c6d1757032f13489847f64074a2eb0, type: 3}
+      propertyPath: shopKeepersItemsForSale.Array.size
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1362143265337886429, guid: d2c6d1757032f13489847f64074a2eb0, type: 3}
+      propertyPath: shopKeepersItemsForSale.Array.data[0]
+      value: 
+      objectReference: {fileID: 11400000, guid: 5099ea7db36bda743b9978b9f8bfc2b0, type: 2}
+    - target: {fileID: 1362143265337886429, guid: d2c6d1757032f13489847f64074a2eb0, type: 3}
+      propertyPath: shopKeepersItemsForSale.Array.data[1]
+      value: 
+      objectReference: {fileID: 11400000, guid: aec57614b55fba34098ca08b24845893, type: 2}
+    - target: {fileID: 1362143265337886429, guid: d2c6d1757032f13489847f64074a2eb0, type: 3}
+      propertyPath: shopKeepersItemsForSale.Array.data[2]
+      value: 
+      objectReference: {fileID: 11400000, guid: f6306903363f7bb4599c6c751f1d9062, type: 2}
+    - target: {fileID: 1362143265337886429, guid: d2c6d1757032f13489847f64074a2eb0, type: 3}
+      propertyPath: shopKeepersItemsForSale.Array.data[3]
+      value: 
+      objectReference: {fileID: 11400000, guid: 8fa2959ee3c617843ab06ddb6dd19b22, type: 2}
+    - target: {fileID: 1362143265337886429, guid: d2c6d1757032f13489847f64074a2eb0, type: 3}
+      propertyPath: shopKeepersItemsForSale.Array.data[4]
+      value: 
+      objectReference: {fileID: 11400000, guid: 550b9f3d42537e447a5a8edde605e12c, type: 2}
+    - target: {fileID: 1362143265337886429, guid: d2c6d1757032f13489847f64074a2eb0, type: 3}
+      propertyPath: shopKeepersItemsForSale.Array.data[5]
+      value: 
+      objectReference: {fileID: 11400000, guid: a02268b3a362ad542911e309b451175d, type: 2}
+    - target: {fileID: 1362143265337886429, guid: d2c6d1757032f13489847f64074a2eb0, type: 3}
+      propertyPath: shopKeepersItemsForSale.Array.data[6]
+      value: 
+      objectReference: {fileID: 11400000, guid: 679d67dc8909477448b72e464a2fe516, type: 2}
+    - target: {fileID: 1362143265337886429, guid: d2c6d1757032f13489847f64074a2eb0, type: 3}
+      propertyPath: shopKeepersItemsForSale.Array.data[7]
+      value: 
+      objectReference: {fileID: 11400000, guid: 1e36b445c93544d4e9e2f65d143ef0a2, type: 2}
     - target: {fileID: 3697939699636100622, guid: d2c6d1757032f13489847f64074a2eb0, type: 3}
       propertyPath: m_Color.a
       value: 0

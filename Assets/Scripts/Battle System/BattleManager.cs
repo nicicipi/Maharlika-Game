@@ -11,6 +11,7 @@ using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 using UnityEngine.UIElements;
 using static GameManager;
+using static Unity.VisualScripting.Member;
 
 public class BattleManager : MonoBehaviour
 {
@@ -82,7 +83,6 @@ public class BattleManager : MonoBehaviour
     }
     private void Start()
     {
-        AudioManager.instance.PlayBackgroundMusic(5);
     }
     #region StateUpdates
 
@@ -137,7 +137,6 @@ public class BattleManager : MonoBehaviour
         switch (state)
         {
             case TurnState.PlayerTurn:
-                SetUIState(UIState.ChoiceSelection);
 
                 foreach(var enemy in _activeBattleCharacters)
                 {
@@ -262,7 +261,7 @@ public class BattleManager : MonoBehaviour
             player.SelectCharacter(true);
 
             yield return player.ProcessStatusEffects(true);
-             
+
             if (player.isDead || GameEndCheck())
                 continue;
 
@@ -306,6 +305,7 @@ public class BattleManager : MonoBehaviour
     private IEnumerator PlayerSkillRoutine(BattleSkills move, List<BattleCharacters> targets)
     {
         SetUIState(UIState.None);
+        _currentPlayerCharacter.SelectCharacter(false);
         yield return ExecuteMove(_currentPlayerCharacter, move, targets);
         TriggerPlayerInputEnd();
         _currentPlayerRoutine = null;
@@ -321,6 +321,7 @@ public class BattleManager : MonoBehaviour
         while (!selected)
             yield return null;
 
+        _currentPlayerCharacter.TriggerAnimation(battleMoveLibrary.defaultMove.moveType.ToString());
         yield return ExecuteMove(_currentPlayerCharacter, battleMoveLibrary.defaultMove, target);
         TriggerPlayerInputEnd();
 
@@ -345,6 +346,7 @@ public class BattleManager : MonoBehaviour
                 break;
 
             enemy.SelectCharacter(true);
+            yield return new WaitForSeconds(.5f);
 
             yield return enemy.ProcessStatusEffects(true);
 
@@ -392,6 +394,9 @@ public class BattleManager : MonoBehaviour
             targets.Clear();
             targets.Add(target);
         }
+        
+        enemy.TriggerAnimation(selectedSkill.moveType.ToString());
+        yield return new WaitForSeconds(0.5f);
 
         yield return ExecuteMove(enemy, selectedSkill, targets);
 
@@ -474,6 +479,8 @@ public class BattleManager : MonoBehaviour
                 break;
             case BattleResult.Defeat:
                 GameManager.Singleton.SetPlayState(PlayState.GameOver);
+                GameManager.Singleton.SetGameState(GameState.Roaming);
+                Camera.main.GetComponent<CinemachineBrain>().m_DefaultBlend = new CinemachineBlendDefinition(CinemachineBlendDefinition.Style.EaseInOut, 1f);
                 battleNotice.ShowNotification("Game Over!");
                 yield return new WaitForSeconds(3f);
                 SceneManager.LoadScene("GameOverScene");

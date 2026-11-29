@@ -44,7 +44,7 @@ namespace SaveSystem
             currentStamina = maxStamina;
 
             attack = 10;
-            defence = 9;
+            defence = 0;
             special = 3;
             specialDefence = 5;
             dexterity = 3;
@@ -108,20 +108,17 @@ namespace SaveSystem
                 playerLevel++;
                 leveledUp = true;
 
-                if (playerLevel % 2 == 0)
+                if (playerLevel % 3 == 0)
                 {
                     attack++;
                     special++;
-                    dexterity += 2;
-                }
-                else
-                {
-                    defence += 2;
+                    dexterity += 1;
+                    defence += 1;
                     specialDefence++;
                 }
 
-                maxHP += 15;
-                currentHP = maxHP;
+                maxHP += 10;
+                //currentHP = maxHP;
 
                 maxStamina += 4;
                 currentStamina = maxStamina;
@@ -137,17 +134,38 @@ namespace SaveSystem
             currentStamina = Mathf.Clamp(currentStamina + amountSPtoAdd,0, maxStamina);
         }
 
-        public void EquipWeapon(string weaponName, int weaponPower)
+        public void EquipWeapon(string weaponName, BattleStatModifiers modifier)
         {
             equippedWeaponName = weaponName;
-            this.weaponPower = weaponPower;
+            AddStatModifiers(modifier);
         }
 
-        public void EquipArmor(string armorName, int armorDefence)
+        public void EquipArmor(string armorName, BattleStatModifiers modifier)
         {
             equippedArmorName = armorName;
-            this.armorDefence = armorDefence;
+            AddStatModifiers(modifier);
         }
+        public void AddStatModifiers(BattleStatModifiers modifier)
+        {
+            this.attack += (int)modifier.attack;
+            this.defence += (int)modifier.defence;
+            this.special += (int)modifier.special;
+            this.specialDefence += (int)modifier.specialDefence;
+            this.dexterity += (int)modifier.dexterity;
+            this.weaponPower += (int)modifier.weaponPower;
+            this.armorDefence += (int)modifier.armorDefence;
+        }
+        public void RemoveStatModifiers(BattleStatModifiers modifier)
+        {
+            this.attack -= (int)modifier.attack;
+            this.defence -= (int)modifier.defence;
+            this.special -= (int)modifier.special;
+            this.specialDefence -= (int)modifier.specialDefence;
+            this.dexterity -= (int)modifier.dexterity;
+            this.weaponPower -= (int)modifier.weaponPower;
+            this.armorDefence -= (int)modifier.armorDefence;
+        }
+
         public void UnequipWeapon()
         {
             if (equippedWeaponName == "None")
@@ -155,9 +173,8 @@ namespace SaveSystem
                 return;
             }
             Inventory.Singleton.AddItem(equippedArmorName, 1);
-
+            RemoveStatModifiers(ItemsAssets.Singleton.GetItemData(equippedWeaponName).modifiers);
             equippedWeaponName = "None";
-            this.weaponPower = 0;
         }
         public void UnequipArmor()
         {
@@ -166,8 +183,8 @@ namespace SaveSystem
                 return;
             }
             Inventory.Singleton.AddItem(equippedArmorName,1);
+            RemoveStatModifiers(ItemsAssets.Singleton.GetItemData(equippedWeaponName).modifiers);
             equippedArmorName = "None";
-            this.armorDefence = 0;
         }
 
         public void UseItemOnCharacter(ItemData item)
@@ -188,14 +205,14 @@ namespace SaveSystem
             {
                 AudioManager.instance.PlaySFX(4);
                 UnequipWeapon();
-                EquipWeapon(item.itemName, item.weaponPower);
+                EquipWeapon(item.itemName, item.modifiers);
                 Inventory.Singleton.RemoveItem(item,1);
             }
             else if (item.itemType == ItemType.Armor)
             {
                 AudioManager.instance.PlaySFX(4);
                 UnequipArmor();
-                EquipArmor(item.itemName, item.armorDefence);
+                EquipArmor(item.itemName, item.modifiers);
                 Inventory.Singleton.RemoveItem(item,1);
             }
         }

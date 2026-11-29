@@ -13,16 +13,6 @@ public class GameOverManager : MonoBehaviour
         {
             AudioManager.instance.PlayBackgroundMusic(4);
         }
-
-        if (GameMenuManager.instance != null)
-        {
-            GameMenuManager.instance.gameObject.SetActive(false);
-        }
-
-        if (BattleManager.instance != null)
-        {
-            BattleManager.instance.gameObject.SetActive(false);
-        }
     }
 
     public void QuitToMainMenu()
