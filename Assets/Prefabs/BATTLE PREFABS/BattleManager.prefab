@@ -1064,6 +1064,7 @@ MonoBehaviour:
   _activeStatusEffects: []
   aiMoveCycle: []
   currentMoveCycleIndex: 0
+  priorityTarget: {fileID: 0}
   blockAmount: 0
 --- !u!212 &6466877834454112740
 SpriteRenderer:
@@ -1375,6 +1376,7 @@ MonoBehaviour:
   _activeStatusEffects: []
   aiMoveCycle: []
   currentMoveCycleIndex: 0
+  priorityTarget: {fileID: 0}
   blockAmount: 0
 --- !u!212 &3306793241083098302
 SpriteRenderer:
@@ -1789,7 +1791,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   enemyDatas:
-  - Enemy: {fileID: 11400000, guid: f4537f25c3d376f44be33365c3012726, type: 2}
+  - Enemy: {fileID: 11400000, guid: 34bfc9a205fe56a4f8f2f7563f084d0c, type: 2}
     rewards:
       rewardXP: 0
       rewardItems: []
@@ -2161,7 +2163,7 @@ MonoBehaviour:
   isDead: 0
   skipTurn: 0
   _spriteRenderer: {fileID: 2801659843122628244}
-  deathParticles: {fileID: 0}
+  deathParticles: {fileID: 4270754231669352451, guid: 76fac21fb625bd64fb5f1f8f9fa9d4b8, type: 3}
   selectedMaterial: {fileID: 2100000, guid: 6c8ffea2e4d80e7488bd2a75517356c5, type: 2}
   normalMaterial: {fileID: 2100000, guid: 9b53b775f1c0bd14baa5390056d4139b, type: 2}
   blockAmountText: {fileID: 4997006402964171206}
@@ -2179,6 +2181,7 @@ MonoBehaviour:
   _activeStatusEffects: []
   aiMoveCycle: []
   currentMoveCycleIndex: 0
+  priorityTarget: {fileID: 0}
   blockAmount: 0
 --- !u!212 &2801659843122628244
 SpriteRenderer:
@@ -2584,7 +2587,7 @@ MonoBehaviour:
   isDead: 0
   skipTurn: 0
   _spriteRenderer: {fileID: 731480392597001256}
-  deathParticles: {fileID: 0}
+  deathParticles: {fileID: 4270754231669352451, guid: 76fac21fb625bd64fb5f1f8f9fa9d4b8, type: 3}
   selectedMaterial: {fileID: 2100000, guid: 6c8ffea2e4d80e7488bd2a75517356c5, type: 2}
   normalMaterial: {fileID: 2100000, guid: 9b53b775f1c0bd14baa5390056d4139b, type: 2}
   blockAmountText: {fileID: 8612310683992292543}
@@ -2602,6 +2605,7 @@ MonoBehaviour:
   _activeStatusEffects: []
   aiMoveCycle: []
   currentMoveCycleIndex: 0
+  priorityTarget: {fileID: 0}
   blockAmount: 0
 --- !u!212 &731480392597001256
 SpriteRenderer:
@@ -4882,6 +4886,7 @@ MonoBehaviour:
   _activeStatusEffects: []
   aiMoveCycle: []
   currentMoveCycleIndex: 0
+  priorityTarget: {fileID: 0}
   blockAmount: 0
 --- !u!212 &1796997294290810413
 SpriteRenderer:
@@ -5773,7 +5778,7 @@ MonoBehaviour:
   isDead: 0
   skipTurn: 0
   _spriteRenderer: {fileID: 995974755852035915}
-  deathParticles: {fileID: 0}
+  deathParticles: {fileID: 4270754231669352451, guid: 76fac21fb625bd64fb5f1f8f9fa9d4b8, type: 3}
   selectedMaterial: {fileID: 2100000, guid: 6c8ffea2e4d80e7488bd2a75517356c5, type: 2}
   normalMaterial: {fileID: 2100000, guid: 9b53b775f1c0bd14baa5390056d4139b, type: 2}
   blockAmountText: {fileID: 1396529522994549731}
@@ -5791,6 +5796,7 @@ MonoBehaviour:
   _activeStatusEffects: []
   aiMoveCycle: []
   currentMoveCycleIndex: 0
+  priorityTarget: {fileID: 0}
   blockAmount: 0
 --- !u!212 &995974755852035915
 SpriteRenderer:

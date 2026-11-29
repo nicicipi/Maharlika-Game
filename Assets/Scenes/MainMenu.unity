@@ -5646,6 +5646,54 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7883291253211757905, guid: 01bcd3f79a94370448758df58a5606ca, type: 3}
+      propertyPath: _characterReferences.Array.data[0].unlockableSkills.Array.data[0].skill
+      value: 
+      objectReference: {fileID: 11400000, guid: 880e6bbec7df01841b5e835cb254e253, type: 2}
+    - target: {fileID: 7883291253211757905, guid: 01bcd3f79a94370448758df58a5606ca, type: 3}
+      propertyPath: _characterReferences.Array.data[0].unlockableSkills.Array.data[1].skill
+      value: 
+      objectReference: {fileID: 11400000, guid: 0136827d9eba5a04d9fdd86953d61889, type: 2}
+    - target: {fileID: 7883291253211757905, guid: 01bcd3f79a94370448758df58a5606ca, type: 3}
+      propertyPath: _characterReferences.Array.data[0].unlockableSkills.Array.data[2].skill
+      value: 
+      objectReference: {fileID: 11400000, guid: 1a59b3b018b118a4db8fd7729f9d1708, type: 2}
+    - target: {fileID: 7883291253211757905, guid: 01bcd3f79a94370448758df58a5606ca, type: 3}
+      propertyPath: _characterReferences.Array.data[0].unlockableSkills.Array.data[3].skill
+      value: 
+      objectReference: {fileID: 11400000, guid: 17ec6589a967d4a49b39c334f8fab4c0, type: 2}
+    - target: {fileID: 7883291253211757905, guid: 01bcd3f79a94370448758df58a5606ca, type: 3}
+      propertyPath: _characterReferences.Array.data[1].unlockableSkills.Array.data[0].skill
+      value: 
+      objectReference: {fileID: 11400000, guid: b72a26d21d7a65c4382b879bcac1566b, type: 2}
+    - target: {fileID: 7883291253211757905, guid: 01bcd3f79a94370448758df58a5606ca, type: 3}
+      propertyPath: _characterReferences.Array.data[1].unlockableSkills.Array.data[1].skill
+      value: 
+      objectReference: {fileID: 11400000, guid: 5659e8cf9d7c1dd439f6c918f033c975, type: 2}
+    - target: {fileID: 7883291253211757905, guid: 01bcd3f79a94370448758df58a5606ca, type: 3}
+      propertyPath: _characterReferences.Array.data[1].unlockableSkills.Array.data[2].skill
+      value: 
+      objectReference: {fileID: 11400000, guid: 62a998b6bb93e464cbafa63abf5cab3a, type: 2}
+    - target: {fileID: 7883291253211757905, guid: 01bcd3f79a94370448758df58a5606ca, type: 3}
+      propertyPath: _characterReferences.Array.data[1].unlockableSkills.Array.data[3].skill
+      value: 
+      objectReference: {fileID: 11400000, guid: dae5fe5a1032ec44f9dfd3632ddd9df4, type: 2}
+    - target: {fileID: 7883291253211757905, guid: 01bcd3f79a94370448758df58a5606ca, type: 3}
+      propertyPath: _characterReferences.Array.data[2].unlockableSkills.Array.data[0].skill
+      value: 
+      objectReference: {fileID: 11400000, guid: 92a52060d4b6f184daa373879b7b63ed, type: 2}
+    - target: {fileID: 7883291253211757905, guid: 01bcd3f79a94370448758df58a5606ca, type: 3}
+      propertyPath: _characterReferences.Array.data[2].unlockableSkills.Array.data[1].skill
+      value: 
+      objectReference: {fileID: 11400000, guid: 04c9226f6141cc845b79a4128912db8e, type: 2}
+    - target: {fileID: 7883291253211757905, guid: 01bcd3f79a94370448758df58a5606ca, type: 3}
+      propertyPath: _characterReferences.Array.data[2].unlockableSkills.Array.data[2].skill
+      value: 
+      objectReference: {fileID: 11400000, guid: ddabcd3bb6e1fa146baf30e5ef313d61, type: 2}
+    - target: {fileID: 7883291253211757905, guid: 01bcd3f79a94370448758df58a5606ca, type: 3}
+      propertyPath: _characterReferences.Array.data[2].unlockableSkills.Array.data[3].skill
+      value: 
+      objectReference: {fileID: 11400000, guid: 226f786bc748bde4a94844b19bf7dda2, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

@@ -23,7 +23,6 @@ public class StatusEffect_DefenceAdjustments : StatusEffectData
 
     public override bool OnTurnStart(BattleCharacters target)
     {
-        NotificationPanel.Singleton.ShowNotification($"{target.CharacterName} " + decription);
         target.FlickerColor(color, duration, 2);
         return true;
     }

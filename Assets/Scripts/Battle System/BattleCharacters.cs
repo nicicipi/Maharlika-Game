@@ -51,10 +51,12 @@ public class BattleCharacters : MonoBehaviour
     [Header("AI")]
     public List<BattleSkills> aiMoveCycle = new();
     public int currentMoveCycleIndex = 0;
+    public BattleCharacters priorityTarget;
     private Vector3 _initialLocalPosition;
     private UnityAction _onDeathAction;
     private UnityAction _onTakeDamageAction;
     private Coroutine _flickerColorRoutine;
+    private Coroutine _flickerScaleRoutine;
     private Coroutine _blockRoutine;
 
     private void Awake()
@@ -137,12 +139,15 @@ public class BattleCharacters : MonoBehaviour
     private IEnumerator EnemyDeathSequence()
     {
         Color startColor = _spriteRenderer != null ? _spriteRenderer.color : Color.white;
-
         if (preDeathDelay > 0f)
             yield return new WaitForSeconds(preDeathDelay);
 
         if (deathParticles)
-            Instantiate(deathParticles, transform.position, transform.rotation);
+        {
+            SpawnVFX(deathParticles, 1.3f);
+            SpawnVFX(deathParticles, 1.3f);
+            SpawnVFX(deathParticles, 1.3f);
+        }
 
         float elapsed = 0f;
         while (elapsed < jitterDuration)
@@ -193,7 +198,7 @@ public class BattleCharacters : MonoBehaviour
     }
     public IEnumerator UpdateBlockRoutine(int current, int target)
     {
-        float duration = 0.5f;
+        float duration = 0.25f;
         float elapsed = 0f;
 
         Vector3 originalScale = Vector3.one;
@@ -303,6 +308,29 @@ public class BattleCharacters : MonoBehaviour
         _spriteRenderer.color = startColor;
         _flickerColorRoutine = null;
     }
+    private IEnumerator FlickerScaleRoutine(Vector2 targetScale, float duration)
+    {
+        Vector3 originalScale = isPlayer ? Vector3.one * 2f : Vector3.one;
+        Vector3 squishScale = new(originalScale.x * targetScale.x, originalScale.y * targetScale.y, originalScale.z);
+        Vector3 stretchScale = new(originalScale.x * targetScale.y, originalScale.y * targetScale.x, originalScale.z);
+
+        float elapsed = 0f;
+
+        while (elapsed < duration)
+        {
+            float t = elapsed / duration;
+
+            if (t < 0.5f)
+                transform.localScale = Vector3.Lerp(squishScale, stretchScale, t * 2f);
+            else
+                transform.localScale = Vector3.Lerp(stretchScale, originalScale, (t - 0.5f) * 2f);
+
+            elapsed += Time.deltaTime;
+            yield return null;
+        }
+        transform.localScale = originalScale;
+
+    }
     public void SelectCharacter(bool triggerSelect)
     {
         _spriteRenderer.material = triggerSelect ? selectedMaterial : normalMaterial;
@@ -331,6 +359,15 @@ public class BattleCharacters : MonoBehaviour
         }
         _spriteRenderer.color = Color.white;
         _flickerColorRoutine = StartCoroutine(FlickerColorRoutine(color, duration, pingpong));
+    }
+    public void FlickerScale(Vector2 targetScaleMultiplier, float duration)
+    {
+        if (_flickerScaleRoutine != null)
+        {
+            StopCoroutine(_flickerScaleRoutine);
+            _flickerScaleRoutine = null;
+        }
+        _flickerScaleRoutine = StartCoroutine(FlickerScaleRoutine(targetScaleMultiplier, duration));
     }
     public void TakeDamage(int damage, Color color, bool flicker = true)
     {
@@ -433,6 +470,10 @@ public class BattleCharacters : MonoBehaviour
             }
             yield return null;
         }
+    }
+    public void SetPriorityTarget(BattleCharacters character)
+    {
+        priorityTarget = character;
     }
     #endregion
 

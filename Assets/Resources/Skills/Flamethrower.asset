@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   moveType: 0
   skillName: Flamethrower
-  skillDescription: Apply Burn to your enemy for 3 turns.
-  staminaCost: 20
+  skillDescription: Apply Burn to your enemies.
+  staminaCost: 40
   skillDuration: 1
-  targetSelection: 1
+  targetSelection: 3
   actions:
   - action:
       rid: 228220455653736468

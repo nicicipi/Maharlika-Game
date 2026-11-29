@@ -13,17 +13,23 @@ public class CameraManager : MonoBehaviour
         return camera == ActiveCamera;
     }
 
-    public static void SwitchCamera(CinemachineVirtualCamera newCamera)
+    public static void SwitchCamera(CinemachineVirtualCamera newCamera, bool instantCut)
     {
         newCamera.Priority = 10;
         ActiveCamera = newCamera;
-
         foreach (CinemachineVirtualCamera cam in cameras)
         {
             if (cam != newCamera)
             {
                 cam.Priority = 0;
             }
+        }
+
+        if (instantCut)
+            CinemachineCore.Instance.GetActiveBrain(0).m_DefaultBlend = new CinemachineBlendDefinition(CinemachineBlendDefinition.Style.Cut, 0f);
+        else
+        {
+            CinemachineCore.Instance.GetActiveBrain(0).m_DefaultBlend = new CinemachineBlendDefinition(CinemachineBlendDefinition.Style.EaseInOut, 1f);
         }
     }
 

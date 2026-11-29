@@ -41,11 +41,18 @@ public class AudioManager : MonoBehaviour
         MusicMixer.audioMixer.SetFloat("Music", PercentToVolume(0.1f));
         CharacterMixer.audioMixer.SetFloat("Characters", PercentToVolume(1f));
     }
-    public void PlaySFX(int soundToPlay)
+    public void PlaySFX(int soundToPlay, bool oneshot = false)
     {
         if (soundToPlay >= 0 && soundToPlay < SFX.Length)
         {
-            SFX[soundToPlay].Play();
+            if (oneshot)
+            {
+                SFX[soundToPlay].PlayOneShot(SFX[soundToPlay].clip);
+            }
+            else
+            {
+                SFX[soundToPlay].Play();
+            }
         }
     }
     public void PlayBackgroundMusic(int musicToPlay)

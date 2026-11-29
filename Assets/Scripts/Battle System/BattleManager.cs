@@ -1,5 +1,6 @@
 using BattleSystem;
 using BattleUtils;
+using Cinemachine;
 using SaveSystem;
 using System.Collections;
 using System.Collections.Generic;
@@ -227,9 +228,9 @@ public class BattleManager : MonoBehaviour
     private IEnumerator BattleRoutine()
     {
         yield return SceneTransition.instance.FadeToBlack();
+        Camera.main.GetComponent<CinemachineBrain>().m_DefaultBlend = new CinemachineBlendDefinition(CinemachineBlendDefinition.Style.Cut, 0f);
         battleScene.SetActive(true);
         yield return SceneTransition.instance.FadeFromBlack();
-        yield return new WaitForSeconds(1f);
         while (true)
         {
             
@@ -366,7 +367,6 @@ public class BattleManager : MonoBehaviour
 
             yield return enemy.ProcessStatusEffects(false);
             enemy.SelectCharacter(false);
-
             if (GameEndCheck())
                 break;
         }
@@ -384,9 +384,11 @@ public class BattleManager : MonoBehaviour
 
         // Pick one target for single-target actions.
         if (selectedSkill.targetSelection == TargetSelection.SingleEnemy ||
-            selectedSkill.targetSelection == TargetSelection.SingleAlly)
+            selectedSkill.targetSelection == TargetSelection.SingleAlly || 
+            selectedSkill.targetSelection == TargetSelection.RandomEnemy ||
+            selectedSkill.targetSelection == TargetSelection.RandomAlly)
         {
-            BattleCharacters target = targets[Random.Range(0, targets.Count)];
+            BattleCharacters target = enemy.priorityTarget != null ? enemy.priorityTarget : targets[Random.Range(0, targets.Count)];
             targets.Clear();
             targets.Add(target);
         }
@@ -419,9 +421,10 @@ public class BattleManager : MonoBehaviour
         foreach (var target in targets)
         {
             Debug.Log($"Executing Move {battleMove.skillName}, attacker: {source.CharacterName}, defender: {target.CharacterName}");
-            foreach (var battleAction in battleMove.actions)
+            foreach (var battleAction in _currentBattleMove.actions)
             {
                 yield return battleAction.action.ApplyActionToTarget(source, target);
+                _characterStatsPanel.UpdateSPValues();
                 _characterStatsPanel.UpdateHPValues();
 
             }
@@ -485,6 +488,7 @@ public class BattleManager : MonoBehaviour
         }
 
         yield return SceneTransition.instance.FadeFromBlack();
+        Camera.main.GetComponent<CinemachineBrain>().m_DefaultBlend = new CinemachineBlendDefinition(CinemachineBlendDefinition.Style.EaseInOut, 1f);
         yield return new WaitForSeconds(1f);
         GameManager.Singleton.SetGameState(GameState.Roaming);
         if (_currentBattleTrigger != null)
@@ -522,12 +526,9 @@ public class BattleManager : MonoBehaviour
     public List<BattleCharacters> GetTargettableCharacters(BattleCharacters source, TargetSelection targetSelection)
     {
         List<BattleCharacters> targets = new();
-        
-        List<BattleCharacters> allytargets = source.isPlayer ? _battleCharacterViewPlayers : _battleCharacterViewEnemies;
-        List<BattleCharacters> enemytargets = source.isPlayer ? _battleCharacterViewEnemies : _battleCharacterViewPlayers;
 
-        allytargets.RemoveAll((x) => { return !_activeBattleCharacters.Contains(x); });
-        enemytargets.RemoveAll((x) => { return !_activeBattleCharacters.Contains(x); });
+        List<BattleCharacters> allytargets = _activeBattleCharacters.Where(c => c.isPlayer == source.isPlayer && !c.isDead).ToList();
+        List<BattleCharacters> enemytargets = _activeBattleCharacters.Where(c => c.isPlayer != source.isPlayer && !c.isDead).ToList();
 
         switch (targetSelection)
         {
@@ -545,7 +546,7 @@ public class BattleManager : MonoBehaviour
                     targets.Add(aliveEnemiesRandom[Random.Range(0, aliveEnemiesRandom.Count)]);
                 break;
             case TargetSelection.AllEnemies:
-                targets.AddRange(enemytargets.Where(e => !e.isDead));
+                targets.AddRange(enemytargets);
                 break;
             case TargetSelection.SingleAlly:
                 var aliveAllies = allytargets.Where(p => !p.isDead).ToList();
@@ -557,7 +558,7 @@ public class BattleManager : MonoBehaviour
                     targets.Add(aliveAlliesRandom[Random.Range(0, aliveAlliesRandom.Count)]);
                 break;
             case TargetSelection.AllAllies:
-                targets.AddRange(allytargets.Where(p => !p.isDead));
+                targets.AddRange(allytargets);
                 break;
         }
         return targets;

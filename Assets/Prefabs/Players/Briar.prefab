@@ -146,9 +146,9 @@ MonoBehaviour:
       weaponPower: 0
       armorDefence: 0
     moveSets:
-    - Slash 2
-    - Slash 3
-    - Impact
+    - Guard
+    - Heal
+    - Focus
 --- !u!1 &1975241522543346550
 GameObject:
   m_ObjectHideFlags: 0

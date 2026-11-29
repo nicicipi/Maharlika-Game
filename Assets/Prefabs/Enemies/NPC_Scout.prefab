@@ -347,7 +347,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ab882bffeb5f46e44a0603a5b56ac73d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  moveSpeed: 5
+  moveSpeed: 7
 --- !u!114 &9119732411906864853
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -478,6 +478,7 @@ GameObject:
   - component: {fileID: 7534875716654360599}
   - component: {fileID: 6950921848870932604}
   - component: {fileID: 7857546637586724463}
+  - component: {fileID: 3379834805565301463}
   m_Layer: 8
   m_Name: BattleTrigger
   m_TagString: Untagged
@@ -553,7 +554,7 @@ MonoBehaviour:
       rewardXP: 20
       rewardItems: []
       scrapsReward: 10
-  canRunAway: 0
+  canRunAway: 1
   runAwayDistance: 3
   battleTriggerCooldown: 4
   shouldCompleteQuest: 0
@@ -576,6 +577,9 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
   OnPlayerRun:
+    m_PersistentCalls:
+      m_Calls: []
+  OnBattleEnd:
     m_PersistentCalls:
       m_Calls: []
 --- !u!114 &7857546637586724463
@@ -609,6 +613,31 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
   onTriggerExit:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &3379834805565301463
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6425442273753351745}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ddee4d352f13134b911fbfd81274d81, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  saveID: 
+  checkOnAwake: 1
+  checkOnStart: 0
+  checkOnEnable: 0
+  OnAlreadyTriggered:
+    m_PersistentCalls:
+      m_Calls: []
+  OnNotYetTriggered:
+    m_PersistentCalls:
+      m_Calls: []
+  OnRuntimeTrigger:
     m_PersistentCalls:
       m_Calls: []
 --- !u!1 &7235459384490247337

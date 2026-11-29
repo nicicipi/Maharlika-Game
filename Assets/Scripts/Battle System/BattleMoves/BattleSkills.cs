@@ -67,6 +67,16 @@ namespace BattleSystem
         }
     }
     [Serializable]
+    public class PlaySFX : Action
+    {
+        public int index;
+        public override IEnumerator ApplyActionToTarget(BattleCharacters source, BattleCharacters target)
+        {
+            AudioManager.instance.PlaySFX(index, true);
+            yield return new WaitForSeconds(actionDuration);
+        }
+    }
+    [Serializable]
     public class DamagSelfAction : Action
     {
         public int damageValue;
@@ -83,6 +93,16 @@ namespace BattleSystem
             source.SpawnVFX(actionVFX, 1.2f);
             source.TakeDamage(finalDamage, Color.red);
             Debug.Log($"{source.CharacterName} attacks {target.CharacterName} for {finalDamage} damage");
+            yield return new WaitForSeconds(actionDuration);
+        }
+    }
+    [Serializable]
+    public class TauntAction : Action
+    {
+        public override IEnumerator ApplyActionToTarget(BattleCharacters source, BattleCharacters target)
+        {
+            Debug.Log($"{target.CharacterName} focuses its attention to {source.CharacterName}!");
+            target.SetPriorityTarget(source);
             yield return new WaitForSeconds(actionDuration);
         }
     }
@@ -123,6 +143,19 @@ namespace BattleSystem
         {
             NotificationPanel.Singleton.ShowNotification(notificationText);
             source.FlickerColor(color, actionDuration, 2);
+            yield return new WaitForSeconds(actionDuration);
+        }
+    }
+    [Serializable]
+    public class ColorFlicker : Action
+    {
+        public Color color;
+        public float flickerDuration = 0.5f;
+        public bool source = true;
+        public override IEnumerator ApplyActionToTarget(BattleCharacters source, BattleCharacters target)
+        {
+            BattleCharacters toApply = this.source ? source : target;
+            toApply.FlickerColor(color, flickerDuration, 1);
             yield return new WaitForSeconds(actionDuration);
         }
     }

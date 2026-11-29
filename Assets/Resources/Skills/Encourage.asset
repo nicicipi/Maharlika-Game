@@ -20,6 +20,8 @@ MonoBehaviour:
   targetSelection: 4
   actions:
   - action:
+      rid: 228220759206789143
+  - action:
       rid: 228220759206789122
   references:
     version: 2
@@ -31,3 +33,9 @@ MonoBehaviour:
         actionVFX: {fileID: 4270754231669352451, guid: 205986ea687d6d74f8998c1be32f38f4, type: 3}
         turnCount: 3
         statusEffect: {fileID: 11400000, guid: d44db6709680bd44db967e536ec4c6e3, type: 2}
+    - rid: 228220759206789143
+      type: {class: PlaySFX, ns: BattleSystem, asm: Assembly-CSharp}
+      data:
+        actionDuration: 0
+        actionVFX: {fileID: 0}
+        index: 25

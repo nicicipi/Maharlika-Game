@@ -30,11 +30,11 @@ MonoBehaviour:
       type: {class: DamageAction, ns: BattleSystem, asm: Assembly-CSharp}
       data:
         actionDuration: 0
-        actionVFX: {fileID: 4270754231669352451, guid: 205986ea687d6d74f8998c1be32f38f4, type: 3}
+        actionVFX: {fileID: 0}
         damageValue: 50
     - rid: 228220759206789128
       type: {class: DamagSelfAction, ns: BattleSystem, asm: Assembly-CSharp}
       data:
         actionDuration: 0
-        actionVFX: {fileID: 4270754231669352451, guid: 205986ea687d6d74f8998c1be32f38f4, type: 3}
+        actionVFX: {fileID: 4270754231669352451, guid: 7ceeb3fe0c3de7a46b425e75bb242d8a, type: 3}
         damageValue: 9999
