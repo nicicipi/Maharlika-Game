@@ -76,6 +76,8 @@ public class SceneTransition : MonoBehaviour
         handler.SpawnPlayerOnPoint(GameManager.Singleton.playerPrefab.gameObject, position);
     }
 
+    
+
     private IEnumerator Fade(float startAlpha, float targetAlpha)
     {
         float elapsed = 0f;
@@ -105,7 +107,9 @@ public class SceneTransition : MonoBehaviour
     public IEnumerator FadeToBlack( UnityAction OnEnd = null)
     {
         fadeImage.gameObject.SetActive(true);
-        yield return Fade(0f, 1f);
+        if (fadeImage.color.a != 1f)
+            yield return Fade(0f, 1f);
+        yield return null;
         OnEnd?.Invoke();
     }
 

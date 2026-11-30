@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   itemType: 2
   itemName: Elite Helm
-  itemDescription: 
+  itemDescription: Provides 12 defence.
   itemsImage: {fileID: 21300000, guid: 5b8311e775017fe4dabeb97ddf7ce340, type: 3}
   isBattleItem: 0
   sellValue: 100

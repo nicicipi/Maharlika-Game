@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   itemType: 1
   itemName: Ginunting
-  itemDescription: 
+  itemDescription: Gives 15 attack.
   itemsImage: {fileID: 21300000, guid: 6815840606db7bf4d83a6f3c0b758f6f, type: 3}
   isBattleItem: 0
   sellValue: 100

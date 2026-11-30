@@ -21,3 +21,4 @@ MonoBehaviour:
   AttackAmount: 10
   color: {r: 1, g: 0.87840694, b: 0.07075471, a: 1}
   decription: '''s attack increased by 10!'
+  followupDescription: '''s attack increased!'

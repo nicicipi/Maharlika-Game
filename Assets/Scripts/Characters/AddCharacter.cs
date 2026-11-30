@@ -11,5 +11,14 @@ public class AddCharacter : MonoBehaviour
         NotificationPanel.Singleton.ShowNotification($"{characterToAdd.characterName} joined the team!");
         AudioManager.instance.PlaySFX(36);
         PlayerDataHandler.Singleton.AddCharacter(characterToAdd);
+
+        if (characterToAdd.characterName == "Briar")
+        {
+            Transform Briar = GameManager.Singleton.SpawnFollower(GameManager.Singleton.Briar, GameManager.Singleton.currentPlayer.transform);
+        }
+        if (characterToAdd.characterName == "Adam")
+        {
+            Transform Adam = GameManager.Singleton.SpawnFollower(GameManager.Singleton.Briar, GameManager.Singleton.BriarFollower);
+        }
     }
 }

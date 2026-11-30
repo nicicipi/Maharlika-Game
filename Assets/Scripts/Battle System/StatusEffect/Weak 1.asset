@@ -21,3 +21,4 @@ MonoBehaviour:
   AttackAmount: -50
   color: {r: 0.439, g: 0.749, b: 0.337, a: 1}
   decription: '''s attack got reduced by 50%!'
+  followupDescription: '''s attack is reduced.'

@@ -30,7 +30,7 @@ public static class DisplaySettings
         Screen.autorotateToLandscapeLeft = true;
         Screen.autorotateToLandscapeRight = true;
 #else
-        Screen.SetResolution(DisplayWidth, DisplayHeight, FullScreenMode.Windowed);
+        //Screen.SetResolution(DisplayWidth, DisplayHeight, FullScreenMode.Windowed);
 #endif
 
         Canvas[] canvases = Resources.FindObjectsOfTypeAll<Canvas>();

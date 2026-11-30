@@ -809,8 +809,8 @@ MonoBehaviour:
     target: {fileID: 102900000, guid: 8e3bc34d1d0613f4e997c083133194de, type: 3}
     targetScene: Scene 29 Elevator
   - sceneId: 35
-    target: {fileID: 102900000, guid: 8e3bc34d1d0613f4e997c083133194de, type: 3}
-    targetScene: Scene 29 Elevator
+    target: {fileID: 102900000, guid: ff3d92b7c24c060438a6ade86716fcbb, type: 3}
+    targetScene: Scene 30 Office
 --- !u!1 &6939704286160997414
 GameObject:
   m_ObjectHideFlags: 0
@@ -861,7 +861,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   currentPlayer: {fileID: 0}
+  BriarFollower: {fileID: 0}
+  AdamFollower: {fileID: 0}
   playerPrefab: {fileID: 464732113490101555, guid: b1548eec85a10d54e89848c762ed7c94, type: 3}
+  Briar: {fileID: 5376248457112294903, guid: ef9f0c1b52381584d9abd6761cbfb86e, type: 3}
+  Adam: {fileID: 5376248457112294903, guid: 090a62210de515342bedd497fa1537c1, type: 3}
+  lastFollower: {fileID: 0}
   PlayingStateText: {fileID: 7307259998962149889}
   GameStateText: {fileID: 64477520387146490}
 --- !u!114 &2874782365534077094

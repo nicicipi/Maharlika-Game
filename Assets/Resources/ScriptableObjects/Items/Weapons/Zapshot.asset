@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   itemType: 1
   itemName: Zapshot
-  itemDescription: 
+  itemDescription: Gives 15 attack. AI powered sling shot made by Care Co for kids.
   itemsImage: {fileID: 21300000, guid: f7fe67bc46c1e33409e1ec7c8a29ad0f, type: 3}
   isBattleItem: 0
   sellValue: 100

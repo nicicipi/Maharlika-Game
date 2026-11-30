@@ -24,7 +24,7 @@ MonoBehaviour:
       maxHP: 75
       currentStamina: 100
       maxStamina: 100
-      attack: 0
+      attack: 5
       defence: 0
       special: 0
       specialDefence: 0

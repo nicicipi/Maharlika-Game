@@ -151,6 +151,9 @@ EditorBuildSettings:
     path: Assets/Scenes/WorldScenes/Stage 4 City/Scene 28 Reception.unity
     guid: 83a904dae40b2154793cfff76633a7c1
   - enabled: 1
+    path: Assets/Scenes/WorldScenes/Stage 4 City/Scene 30 Office.unity
+    guid: ff3d92b7c24c060438a6ade86716fcbb
+  - enabled: 1
     path: Assets/Scenes/WorldScenes/Stage 4 City/Scene 29 Elevator.unity
     guid: 8e3bc34d1d0613f4e997c083133194de
   m_configObjects: {}

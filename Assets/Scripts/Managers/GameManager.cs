@@ -9,7 +9,19 @@ public class GameManager : MonoBehaviour
 {
     public static GameManager Singleton;
     public Player currentPlayer;
+    public Transform BriarFollower;
+    public Transform AdamFollower;
     public Player playerPrefab;
+    public Follower Briar;
+    public Follower Adam;
+    public Transform lastFollower;
+    public Transform SpawnFollower(Follower followerPrefab, Transform target)
+    {
+        Follower follower = Instantiate(followerPrefab, target.position, Quaternion.identity);
+        follower.SetTarget(target);
+        lastFollower = follower.transform;
+        return follower.transform;
+    }
     public enum GameState
     {
         Dialogue,
@@ -51,11 +63,11 @@ public class GameManager : MonoBehaviour
         if (CurrentPlayingState == PlayState.Loading)
             return;
 
-        if (Input.GetKeyUp(KeyCode.I))
-        {
-            Debug.Log("Data has been saved");
-            DebugSave();
-        }
+        //if (Input.GetKeyUp(KeyCode.I))
+        //{
+        //    Debug.Log("Data has been saved");
+        //    DebugSave();
+        //}
 
         if (Input.GetKeyUp(KeyCode.O))
         {

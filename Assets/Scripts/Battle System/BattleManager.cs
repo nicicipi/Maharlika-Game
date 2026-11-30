@@ -59,20 +59,25 @@ public class BattleManager : MonoBehaviour
     [SerializeField] private List<ItemData> tier2Pool = new();
     [SerializeField] private List<ItemData> tier3Pool = new();
     [SerializeField] private List<ItemData> tier4Pool = new();
+    private int lastReward = 1;
     public ItemData GetRandomReward(int pool)
     {
         switch (pool)
         {
             case 1:
+                lastReward = 1;
                 return tier1Pool[UnityEngine.Random.Range(0, tier1Pool.Count)];
             case 2:
+                lastReward = 2;
                 return tier2Pool[UnityEngine.Random.Range(0, tier2Pool.Count)];
             case 3:
+                lastReward = 3;
                 return tier3Pool[UnityEngine.Random.Range(0, tier3Pool.Count)];
             case 4:
+                lastReward = 4;
                 return tier4Pool[UnityEngine.Random.Range(0, tier4Pool.Count)];
         }
-        return null;
+        return GetRandomReward(lastReward);
     }
     private void Awake()
     {
@@ -180,7 +185,7 @@ public class BattleManager : MonoBehaviour
         _runningAway = false;
         _rewardsPool.Clear();
         GameManager.Singleton.SetGameState(GameState.Battle);
-        _currentBattleTrigger = currentBattleTrigger; ;
+        _currentBattleTrigger = currentBattleTrigger;
         PlayerCharacters ??= _playerData.characters;
         SetupBattleCharacters(PlayerCharacters, Enemies);
         _battleRoutine = StartCoroutine(BattleRoutine());
@@ -478,12 +483,11 @@ public class BattleManager : MonoBehaviour
         yield return SceneTransition.instance.FadeToBlack();
         battleScene.SetActive(false);
         _activeBattleCharacters.Clear();
-        AudioManager.instance.StopBattleMusic();
 
         switch (result)
         {
             case BattleResult.Victory:
-                if(_rewardsPool.Count > 0 && _enableRewards)
+                if (_rewardsPool.Count > 0 && _enableRewards)
                 {
                     BattleRewardsHandler.instance.PrepareRewardScreen(_rewardsPool);
                     BattleRewardsHandler.instance.DisplayMessages();
@@ -491,7 +495,6 @@ public class BattleManager : MonoBehaviour
                 if (_currentBattleTrigger != null)
                 {
                     _currentBattleTrigger.MarkEnemyDefeated();
-                    _currentBattleTrigger = null;
                 }
                 break;
             case BattleResult.Defeat:
@@ -506,17 +509,29 @@ public class BattleManager : MonoBehaviour
                 if (_currentBattleTrigger != null)
                 {
                     _currentBattleTrigger.PlayerRun();
-                    _currentBattleTrigger = null;
                 }
                 break;
         }
+        bool nextBattle = false;
+        if (_currentBattleTrigger.OnBattleEnd != null)
+        {
+            nextBattle = true;
+        }
 
-        yield return SceneTransition.instance.FadeFromBlack();
-        Camera.main.GetComponent<CinemachineBrain>().m_DefaultBlend = new CinemachineBlendDefinition(CinemachineBlendDefinition.Style.EaseInOut, 1f);
-        yield return new WaitForSeconds(1f);
-        GameManager.Singleton.SetGameState(GameState.Roaming);
-        if (_currentBattleTrigger != null)
+        if (nextBattle)
+        {
+            GameManager.Singleton.SetGameState(GameState.Roaming);
             _currentBattleTrigger.OnBattleEnd?.Invoke();
+        }
+        else
+        {
+            AudioManager.instance.StopBattleMusic();
+            _currentBattleTrigger = null;
+            yield return SceneTransition.instance.FadeFromBlack();
+            Camera.main.GetComponent<CinemachineBrain>().m_DefaultBlend = new CinemachineBlendDefinition(CinemachineBlendDefinition.Style.EaseInOut, 1f);
+            yield return new WaitForSeconds(1f);
+            GameManager.Singleton.SetGameState(GameState.Roaming);
+        }
     }
     public void RunAway(float chance)
     {

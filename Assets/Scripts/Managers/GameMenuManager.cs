@@ -227,11 +227,12 @@ public class GameMenuManager : MonoBehaviour
                 PlayerDataHandler.Singleton.currentPlayerData.GetCharacter("Briar").stats.UseItemOnCharacter(activeItem);
                 break;
             case 2:
-                PlayerDataHandler.Singleton.currentPlayerData.GetCharacter("Adam").stats.UseItemOnCharacter(activeItem);
+                PlayerDataHandler.Singleton.currentPlayerData.GetCharacter("AD4M").stats.UseItemOnCharacter(activeItem);
                 break;
         }
         UpdateItemsInventory();
         UpdateStats();
+        CloseCharacterChoicePanel();
     }
     public Button LykaButton, BriarButton, AdamButton;
     public void OpenCharacterChoicePanel()
@@ -244,8 +245,8 @@ public class GameMenuManager : MonoBehaviour
         AdamButton.gameObject.SetActive(false);
 
         LykaButton.gameObject.SetActive(PlayerDataHandler.Singleton.currentPlayerData.GetCharacter("Lyka") != null);
-        BriarButton.gameObject.SetActive(PlayerDataHandler.Singleton.currentPlayerData.GetCharacter("Briar") != null);
-        AdamButton.gameObject.SetActive(PlayerDataHandler.Singleton.currentPlayerData.GetCharacter("Adam") != null);
+        BriarButton.gameObject.SetActive(PlayerDataHandler.Singleton.currentPlayerData.GetCharacter("Briar") != null );
+        AdamButton.gameObject.SetActive(PlayerDataHandler.Singleton.currentPlayerData.GetCharacter("AD4M") != null);
     }
     //    if (activeItem == null)
     //    {

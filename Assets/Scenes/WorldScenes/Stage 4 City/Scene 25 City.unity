@@ -338,7 +338,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6292557617673198613, guid: 2ff129dd4e251bd4186406ae06c11a4f, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -64.99
+      value: -62.3
       objectReference: {fileID: 0}
     - target: {fileID: 6292557617673198613, guid: 2ff129dd4e251bd4186406ae06c11a4f, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1126,6 +1126,10 @@ PrefabInstance:
       value: TextFaderHandler, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 6850156159241230854, guid: db08289c6a7d3fb4a98b26a79d981810, type: 3}
+      propertyPath: onTriggerEnter.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_IntArgument
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6850156159241230854, guid: db08289c6a7d3fb4a98b26a79d981810, type: 3}
       propertyPath: onTriggerEnter.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_IntArgument
       value: 0
       objectReference: {fileID: 0}
@@ -1735,6 +1739,18 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: 34.9
       objectReference: {fileID: 0}
+    - target: {fileID: 7492601522323343406, guid: ccb112769da0318458a823f6301a8bb2, type: 3}
+      propertyPath: sceneEntryPoints.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7492601522323343406, guid: ccb112769da0318458a823f6301a8bb2, type: 3}
+      propertyPath: sceneEntryPoints.Array.data[2]
+      value: 
+      objectReference: {fileID: 1930576026}
+    - target: {fileID: 7492601522323343406, guid: ccb112769da0318458a823f6301a8bb2, type: 3}
+      propertyPath: sceneEntryPoints.Array.data[3]
+      value: 
+      objectReference: {fileID: 1334011088}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -2011,20 +2027,24 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
-      propertyPath: m_NormalizedViewPortRect.x
-      value: 0.12537314
+      propertyPath: orthographic size
+      value: 7.5
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
-      propertyPath: m_NormalizedViewPortRect.y
+      propertyPath: m_NormalizedViewPortRect.x
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
+      propertyPath: m_NormalizedViewPortRect.y
+      value: 0.02164502
+      objectReference: {fileID: 0}
+    - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.width
-      value: 0.7482587
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.height
-      value: 0.99999994
+      value: 0.9577922
       objectReference: {fileID: 0}
     - target: {fileID: 1608576437782023635, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2333,6 +2353,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 1944322466, guid: 103a672df92accd44866fe0e676259e3, type: 3}
+    - target: {fileID: 6091203550261050788, guid: 9be80ef4b5bdfff4caff5ccf8aee5037, type: 3}
+      propertyPath: saveID
+      value: b3f192db-6af8-41d5-81bc-6abae058fa93
+      objectReference: {fileID: 0}
     - target: {fileID: 6653426967781938079, guid: 9be80ef4b5bdfff4caff5ccf8aee5037, type: 3}
       propertyPath: m_LocalPosition.x
       value: 26.75

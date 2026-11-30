@@ -144,19 +144,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.x
-      value: 0.12482066
-      objectReference: {fileID: 0}
-    - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
-      propertyPath: m_NormalizedViewPortRect.y
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
+      propertyPath: m_NormalizedViewPortRect.y
+      value: 0.023706896
+      objectReference: {fileID: 0}
+    - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.width
-      value: 0.7498805
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.height
-      value: 1
+      value: 0.95366377
       objectReference: {fileID: 0}
     - target: {fileID: 1608576437782023635, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_LocalPosition.x
@@ -837,7 +837,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   enemyDatas:
-  - Enemy: {fileID: 11400000, guid: e4cca720c8c15e54a8949e4447a3c59c, type: 2}
+  - Enemy: {fileID: 11400000, guid: 9654fc86fedbd364da160c2150baff3c, type: 2}
     rewards:
       XPreward: 50
       rewardItemsPool: 1
@@ -1948,7 +1948,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   enemyDatas:
-  - Enemy: {fileID: 11400000, guid: e4cca720c8c15e54a8949e4447a3c59c, type: 2}
+  - Enemy: {fileID: 11400000, guid: 9654fc86fedbd364da160c2150baff3c, type: 2}
     rewards:
       XPreward: 50
       rewardItemsPool: 1
@@ -1982,7 +1982,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 2086904967}
         m_TargetAssemblyTypeName: BattleInstantiator, Assembly-CSharp
-        m_MethodName: SetupBattle
+        m_MethodName: StartBattle
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -3349,6 +3349,7 @@ GameObject:
   - component: {fileID: 2086904966}
   - component: {fileID: 2086904968}
   - component: {fileID: 2086904967}
+  - component: {fileID: 2086904969}
   m_Layer: 0
   m_Name: Fight3
   m_TagString: Untagged
@@ -3389,16 +3390,6 @@ MonoBehaviour:
       XPreward: 500
       rewardItemsPool: 1
       scrapsReward: 0
-  - Enemy: {fileID: 11400000, guid: 9654fc86fedbd364da160c2150baff3c, type: 2}
-    rewards:
-      XPreward: 500
-      rewardItemsPool: 1
-      scrapsReward: 0
-  - Enemy: {fileID: 11400000, guid: 9654fc86fedbd364da160c2150baff3c, type: 2}
-    rewards:
-      XPreward: 500
-      rewardItemsPool: 1
-      scrapsReward: 0
   canRunAway: 0
   _enableRewards: 0
   runAwayDistance: 2
@@ -3434,6 +3425,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 1
         m_CallState: 2
+      - m_Target: {fileID: 2086904969}
+        m_TargetAssemblyTypeName: SFXHandler, Assembly-CSharp
+        m_MethodName: PlayMusic
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 6
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
   OnPlayerRun:
     m_PersistentCalls:
       m_Calls: []
@@ -3465,6 +3468,18 @@ MonoBehaviour:
   OnRuntimeTrigger:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &2086904969
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2086904965}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35230c4a65c717249a4eac92e097acb1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!114 &654683276231082213
 MonoBehaviour:
   m_ObjectHideFlags: 0
