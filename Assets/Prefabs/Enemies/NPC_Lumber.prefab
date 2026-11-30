@@ -552,9 +552,10 @@ MonoBehaviour:
   - Enemy: {fileID: 11400000, guid: 6760edcb5651b0c46bc5c40e49c14bac, type: 2}
     rewards:
       XPreward: 100
-      rewardItems: []
+      rewardItemsPool: 2
       scrapsReward: 10
   canRunAway: 1
+  _enableRewards: 1
   runAwayDistance: 3
   battleTriggerCooldown: 4
   shouldCompleteQuest: 0
@@ -613,6 +614,15 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
   onTriggerExit:
+    m_PersistentCalls:
+      m_Calls: []
+  onAwake:
+    m_PersistentCalls:
+      m_Calls: []
+  onEnable:
+    m_PersistentCalls:
+      m_Calls: []
+  onStart:
     m_PersistentCalls:
       m_Calls: []
 --- !u!114 &3379834805565301463

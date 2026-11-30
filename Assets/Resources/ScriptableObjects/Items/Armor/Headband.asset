@@ -16,8 +16,9 @@ MonoBehaviour:
   itemName: Headband
   itemDescription: A Simple headband.
   itemsImage: {fileID: 21300000, guid: b2a49a00b49979c4b913accce8a9dc34, type: 3}
-  sellValue: 0
-  buyValue: 0
+  isBattleItem: 0
+  sellValue: 100
+  buyValue: 500
   amountOfAffect: 0
   affectType: 0
   isStackable: 0

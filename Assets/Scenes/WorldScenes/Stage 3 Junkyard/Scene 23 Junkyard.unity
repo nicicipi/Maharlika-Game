@@ -1305,7 +1305,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3379834805565301463, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
       propertyPath: OnAlreadyTriggered.m_PersistentCalls.m_Calls.Array.size
-      value: 4
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 3379834805565301463, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
       propertyPath: OnAlreadyTriggered.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
@@ -1321,6 +1321,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3379834805565301463, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
       propertyPath: OnAlreadyTriggered.m_PersistentCalls.m_Calls.Array.data[3].m_Mode
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3379834805565301463, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
+      propertyPath: OnAlreadyTriggered.m_PersistentCalls.m_Calls.Array.data[4].m_Mode
       value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 3379834805565301463, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
@@ -1340,6 +1344,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1489578249}
     - target: {fileID: 3379834805565301463, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
+      propertyPath: OnAlreadyTriggered.m_PersistentCalls.m_Calls.Array.data[4].m_Target
+      value: 
+      objectReference: {fileID: 136542841}
+    - target: {fileID: 3379834805565301463, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
       propertyPath: OnAlreadyTriggered.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
       objectReference: {fileID: 0}
@@ -1353,6 +1361,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3379834805565301463, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
       propertyPath: OnAlreadyTriggered.m_PersistentCalls.m_Calls.Array.data[3].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3379834805565301463, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
+      propertyPath: OnAlreadyTriggered.m_PersistentCalls.m_Calls.Array.data[4].m_CallState
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 3379834805565301463, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
@@ -1372,6 +1384,10 @@ PrefabInstance:
       value: SetActive
       objectReference: {fileID: 0}
     - target: {fileID: 3379834805565301463, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
+      propertyPath: OnAlreadyTriggered.m_PersistentCalls.m_Calls.Array.data[4].m_MethodName
+      value: SetActive
+      objectReference: {fileID: 0}
+    - target: {fileID: 3379834805565301463, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
       propertyPath: OnAlreadyTriggered.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
       value: UnityEngine.GameObject, UnityEngine
       objectReference: {fileID: 0}
@@ -1388,8 +1404,16 @@ PrefabInstance:
       value: UnityEngine.GameObject, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 3379834805565301463, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
+      propertyPath: OnAlreadyTriggered.m_PersistentCalls.m_Calls.Array.data[4].m_TargetAssemblyTypeName
+      value: UnityEngine.GameObject, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 3379834805565301463, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
       propertyPath: OnAlreadyTriggered.m_PersistentCalls.m_Calls.Array.data[3].m_Arguments.m_BoolArgument
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3379834805565301463, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
+      propertyPath: OnAlreadyTriggered.m_PersistentCalls.m_Calls.Array.data[4].m_Arguments.m_BoolArgument
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3379834805565301463, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
       propertyPath: OnAlreadyTriggered.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
@@ -1407,6 +1431,10 @@ PrefabInstance:
       propertyPath: OnAlreadyTriggered.m_PersistentCalls.m_Calls.Array.data[3].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
+    - target: {fileID: 3379834805565301463, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
+      propertyPath: OnAlreadyTriggered.m_PersistentCalls.m_Calls.Array.data[4].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 3688965971562171685, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
       propertyPath: m_FlipX
       value: 1
@@ -1417,7 +1445,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6950921848870932604, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
       propertyPath: OnDefeat.m_PersistentCalls.m_Calls.Array.size
-      value: 3
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 6950921848870932604, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
+      propertyPath: enemyDatas.Array.data[0].rewards.scrapsReward
+      value: 500
       objectReference: {fileID: 0}
     - target: {fileID: 6950921848870932604, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
       propertyPath: OnDefeat.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
@@ -1428,8 +1460,12 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6950921848870932604, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
+      propertyPath: OnDefeat.m_PersistentCalls.m_Calls.Array.data[3].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6950921848870932604, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
       propertyPath: enemyDatas.Array.data[0].rewards.rewardItems.Array.size
-      value: 2
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6950921848870932604, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
       propertyPath: OnDefeat.m_PersistentCalls.m_Calls.Array.data[1].m_Target
@@ -1440,9 +1476,13 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 195436492}
     - target: {fileID: 6950921848870932604, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
+      propertyPath: OnDefeat.m_PersistentCalls.m_Calls.Array.data[3].m_Target
+      value: 
+      objectReference: {fileID: 195436494}
+    - target: {fileID: 6950921848870932604, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
       propertyPath: enemyDatas.Array.data[0].rewards.rewardItems.Array.data[0]
       value: 
-      objectReference: {fileID: 11400000, guid: 805dfae9d6bee4144b3f7df1ce061fe4, type: 2}
+      objectReference: {fileID: 11400000, guid: efb7c5f920fb26e49bc9520b4837d300, type: 2}
     - target: {fileID: 6950921848870932604, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
       propertyPath: enemyDatas.Array.data[0].rewards.rewardItems.Array.data[1]
       value: 
@@ -1456,12 +1496,20 @@ PrefabInstance:
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 6950921848870932604, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
+      propertyPath: OnDefeat.m_PersistentCalls.m_Calls.Array.data[3].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6950921848870932604, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
       propertyPath: OnDefeat.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
       value: SetActive
       objectReference: {fileID: 0}
     - target: {fileID: 6950921848870932604, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
       propertyPath: OnDefeat.m_PersistentCalls.m_Calls.Array.data[2].m_MethodName
       value: TriggerSaveFlag
+      objectReference: {fileID: 0}
+    - target: {fileID: 6950921848870932604, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
+      propertyPath: OnDefeat.m_PersistentCalls.m_Calls.Array.data[3].m_MethodName
+      value: AddItem
       objectReference: {fileID: 0}
     - target: {fileID: 6950921848870932604, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
       propertyPath: OnDefeat.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
@@ -1472,11 +1520,19 @@ PrefabInstance:
       value: SaveFlagHandler, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 6950921848870932604, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
+      propertyPath: OnDefeat.m_PersistentCalls.m_Calls.Array.data[3].m_TargetAssemblyTypeName
+      value: ItemDataHandler, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 6950921848870932604, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
       propertyPath: OnDefeat.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_BoolArgument
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6950921848870932604, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
       propertyPath: OnDefeat.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_BoolArgument
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6950921848870932604, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
+      propertyPath: OnDefeat.m_PersistentCalls.m_Calls.Array.data[3].m_Arguments.m_BoolArgument
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6950921848870932604, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
@@ -1487,6 +1543,10 @@ PrefabInstance:
       propertyPath: OnDefeat.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
+    - target: {fileID: 6950921848870932604, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
+      propertyPath: OnDefeat.m_PersistentCalls.m_Calls.Array.data[3].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 7534875716654360599, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
       propertyPath: m_Radius
       value: 8.12
@@ -1494,7 +1554,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6425442273753351745, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 195436494}
   m_SourcePrefab: {fileID: 100100000, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
 --- !u!1 &195436490 stripped
 GameObject:
@@ -1511,12 +1574,44 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 3379834805565301463, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
   m_PrefabInstance: {fileID: 195436489}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 195436493}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0ddee4d352f13134b911fbfd81274d81, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!1 &195436493 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6425442273753351745, guid: 8a352920e9a10b84a9324df4fe260acf, type: 3}
+  m_PrefabInstance: {fileID: 195436489}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &195436494
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 195436493}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5011dc3ce54d5e4a819d8f2f12b5b1b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  announce: 1
+  itemReference:
+  - itemData: {fileID: 11400000, guid: 805dfae9d6bee4144b3f7df1ce061fe4, type: 2}
+    amount: 1
+  - itemData: {fileID: 11400000, guid: efb7c5f920fb26e49bc9520b4837d300, type: 2}
+    amount: 1
+  OnSuccessfulAdd:
+    m_PersistentCalls:
+      m_Calls: []
+  OnSuccessfulRemove:
+    m_PersistentCalls:
+      m_Calls: []
+  OnFailRemove:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &201990239
 GameObject:
   m_ObjectHideFlags: 0
@@ -9245,7 +9340,758 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   triggerOnEnter: 1
   dialogue:
-    dialogueLines: []
+    dialogueLines:
+    - character:
+        name: Lyka
+        icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
+      line: " \u2026What\u2019s wrong with that thing?\r\n"
+      voiceLine: {fileID: 8300000, guid: 44c752121f1d2db4892df528b58d37d4, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Briar
+        icon: {fileID: 21300000, guid: a63c2aecada68834ab06e5ce7823ac06, type: 3}
+      line: "uhhh\u2026 Lyka..."
+      voiceLine: {fileID: 8300000, guid: 2f48fc3701acfc44f9a3136569d48b91, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Lyka
+        icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
+      line: Be on your guard.
+      voiceLine: {fileID: 8300000, guid: 44c752121f1d2db4892df528b58d37d4, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: A-D4M
+        icon: {fileID: 21300000, guid: 9c47a99169fac9449a91727ed9210e2d, type: 3}
+      line: Hello friends!
+      voiceLine: {fileID: 8300000, guid: f69cdddce28b22b4b98a19a0a4db85d9, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Lyka
+        icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
+      line: huh?
+      voiceLine: {fileID: 8300000, guid: 1ea3718944ffbc84fb7213793836bcb1, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Lyka
+        icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
+      line: huh?
+      voiceLine: {fileID: 8300000, guid: 1ea3718944ffbc84fb7213793836bcb1, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: A-D4M
+        icon: {fileID: 21300000, guid: 9c47a99169fac9449a91727ed9210e2d, type: 3}
+      line: It has been so long since I have met humans again, nice to meet you!
+      voiceLine: {fileID: 8300000, guid: 7743c18a59562b246934121fcd914452, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Lyka
+        icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
+      line: "\u2026.What are you talking about?\r\n"
+      voiceLine: {fileID: 8300000, guid: f4b9fee3ca3592347a6f7bdf6ddc73e7, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: A-D4M
+        icon: {fileID: 21300000, guid: 9c47a99169fac9449a91727ed9210e2d, type: 3}
+      line: Oh! Where are my manners?
+      voiceLine: {fileID: 8300000, guid: e26fa1b428357c548befb0ab89c8ea42, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: A-D4M
+        icon: {fileID: 21300000, guid: 9c47a99169fac9449a91727ed9210e2d, type: 3}
+      line: ' I am A-D4M, your friendly robot assistant! '
+      voiceLine: {fileID: 8300000, guid: 7633826d870500e4ebabd0ced0f5f545, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Briar
+        icon: {fileID: 21300000, guid: a63c2aecada68834ab06e5ce7823ac06, type: 3}
+      line: "Wait Lyka. This could be good for us. \r\n"
+      voiceLine: {fileID: 8300000, guid: 210c266d35268564a85dbe6267d143fd, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Lyka
+        icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
+      line: "How so? I don\u2019t want to team up with a robot. What if he does something
+        that sabotages us!\r\n"
+      voiceLine: {fileID: 8300000, guid: 21c361e2abc221145a525799b96ba365, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Briar
+        icon: {fileID: 21300000, guid: a63c2aecada68834ab06e5ce7823ac06, type: 3}
+      line: 'Do you honestly think that thing can do harm to us right now?
+
+'
+      voiceLine: {fileID: 8300000, guid: 90e6b9073ba953b4da0bc4bd741a5cb8, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Briar
+        icon: {fileID: 21300000, guid: a63c2aecada68834ab06e5ce7823ac06, type: 3}
+      line: "Whatever the case, I don\u2019t think we can do it alone.  "
+      voiceLine: {fileID: 8300000, guid: acadf6a7262f77a4aac561a0153fa4fd, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Briar
+        icon: {fileID: 21300000, guid: a63c2aecada68834ab06e5ce7823ac06, type: 3}
+      line: "Our enemies will get stronger shouldn\u2019t we take our chances with
+        it?\r"
+      voiceLine: {fileID: 8300000, guid: c369c77a866aece41bad08d571676a3d, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Lyka
+        icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
+      line: "... Fine.\n\r"
+      voiceLine: {fileID: 8300000, guid: 89d431861426078448e40a599bdae9d2, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Lyka
+        icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
+      line: "Alright. I\u2019ll bite."
+      voiceLine: {fileID: 8300000, guid: 45172c006d4187346ae8ed8098513e30, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Lyka
+        icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
+      line: "What\u2019s your name again?\r\n"
+      voiceLine: {fileID: 8300000, guid: df349d7794aa69449b3b89641471ce39, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: A-D4M
+        icon: {fileID: 21300000, guid: 9c47a99169fac9449a91727ed9210e2d, type: 3}
+      line: 'I am A-D4M! Your friendly robot assistant!
+
+'
+      voiceLine: {fileID: 8300000, guid: 7633826d870500e4ebabd0ced0f5f545, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Lyka
+        icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
+      line: "Too complicated I\u2019ll call you Adam.\r\n\n"
+      voiceLine: {fileID: 8300000, guid: 1dc39821413f4ca4eacea21f2b8b4c87, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Lyka
+        icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
+      line: 'Adam, what can you do? Because I doubt CARE CO. can create something
+        nice.
+
+'
+      voiceLine: {fileID: 8300000, guid: 16ed2f96ed158064caecccbc3926b15a, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Adam
+        icon: {fileID: 21300000, guid: 9c47a99169fac9449a91727ed9210e2d, type: 3}
+      line: ' I am built for all functions! I am built with the capacity to serve
+        humans which includes; house chores, business management, accounting, babysitting,
+        construction, tutor, friend, linguist, all-around search engine with my extensive
+        archive!'
+      voiceLine: {fileID: 8300000, guid: 5f480a22e223de64a8c93fe5b6925214, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Lyka
+        icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
+      line: " I haven't heard of CARE CO. robots having those functions. \r\n"
+      voiceLine: {fileID: 8300000, guid: 7bf16f616b74dcf4fa08dae226122b98, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Adam
+        icon: {fileID: 21300000, guid: 9c47a99169fac9449a91727ed9210e2d, type: 3}
+      line: 'I am also a bodyguard and can provide protection.
+
+'
+      voiceLine: {fileID: 8300000, guid: cacbefdc0a7e0b441920d9f1dfd486a2, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Lyka
+        icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
+      line: "Then why are you here in the junkyward? Surely they\u2019d want to have
+        a robot assistant.\n"
+      voiceLine: {fileID: 8300000, guid: 9096de64e53c5fd47838afd7f4b1bfbc, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Adam
+        icon: {fileID: 21300000, guid: 9c47a99169fac9449a91727ed9210e2d, type: 3}
+      line: 'I do not remember.
+
+'
+      voiceLine: {fileID: 8300000, guid: cf25ac84192d2e947894103b6bd58cc7, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Adam
+        icon: {fileID: 21300000, guid: 9c47a99169fac9449a91727ed9210e2d, type: 3}
+      line: "I remember being in a lab then I am in the junkyard. \r\n"
+      voiceLine: {fileID: 8300000, guid: fc77a6c100e05604aa1cad76d2f24030, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Adam
+        icon: {fileID: 21300000, guid: 9c47a99169fac9449a91727ed9210e2d, type: 3}
+      line: "My creator, he was telling his board members that I was a piece of scrap.
+        My program was too complicated. I had unnecessary consciousness. My code
+        can be repurposed instead. \r\n"
+      voiceLine: {fileID: 8300000, guid: e87e873ca07b5e845baebcdf83e2457c, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Briar
+        icon: {fileID: 21300000, guid: a63c2aecada68834ab06e5ce7823ac06, type: 3}
+      line: "Lyka, it was the original. All the robots were made from its code.\r"
+      voiceLine: {fileID: 8300000, guid: b02e96db8b629b84d86c0d0a4b747308, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Lyka
+        icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
+      line: "Then why isn\u2019t it attacking us? It's not as violent as the other
+        ones. \r"
+      voiceLine: {fileID: 8300000, guid: 7d728221e47cc5b438e64107aa098335, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Adam
+        icon: {fileID: 21300000, guid: 9c47a99169fac9449a91727ed9210e2d, type: 3}
+      line: I do not remember anything else but I know that I was not built for that.
+        My purpose is not for violence, my programming does not allow me to hurt
+        humans on my own. I was meant to help and protect when necessary.
+      voiceLine: {fileID: 8300000, guid: 628d055d8e0d1be408e34d583d3bc3fb, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Lyka
+        icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
+      line: "So you were thrown out. Because they never meant to build a friendly
+        robot. One that\u2019s designed to help.\r\n"
+      voiceLine: {fileID: 8300000, guid: 11ac6733765f1404aa4133ac0ff1ab1d, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Briar
+        icon: {fileID: 21300000, guid: a63c2aecada68834ab06e5ce7823ac06, type: 3}
+      line: "\u2026That\u2019s so sad\r\n"
+      voiceLine: {fileID: 0}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Adam
+        icon: {fileID: 21300000, guid: 9c47a99169fac9449a91727ed9210e2d, type: 3}
+      line: " Do not be sad, human. I am glad I have met you. It has been so long
+        since I\u2019ve been around humans. I am glad the first ones I met again
+        were kind. \r\n\r\n"
+      voiceLine: {fileID: 8300000, guid: 07afd7b6f47e7f740b0f082c4a9f2032, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Lyka
+        icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
+      line: 'Can you call us by our names instead?
+
+'
+      voiceLine: {fileID: 8300000, guid: bfe4458da33099d48a14159b8be09aa9, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Adam
+        icon: {fileID: 21300000, guid: 9c47a99169fac9449a91727ed9210e2d, type: 3}
+      line: 'Of course! What are your names?
+
+'
+      voiceLine: {fileID: 8300000, guid: 44b97365f39c3764ba33e24247dfee4c, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Lyka
+        icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
+      line: "I\u2019m Lyka and that\u2019s Briar\r\n"
+      voiceLine: {fileID: 8300000, guid: f911c552c5c659d47aa7ab2a1ef9f327, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Adam
+        icon: {fileID: 21300000, guid: 9c47a99169fac9449a91727ed9210e2d, type: 3}
+      line: 'Nice to meet you, Friend Lyka and Friend Briar!
+
+'
+      voiceLine: {fileID: 8300000, guid: d1378b814972eda4f9d09e0d4b07da2e, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Lyka
+        icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
+      line: 'Then I suppose you can help us fight?
+
+'
+      voiceLine: {fileID: 8300000, guid: 19322fe3c818be54cb22c8d092f1a03a, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Adam
+        icon: {fileID: 21300000, guid: 9c47a99169fac9449a91727ed9210e2d, type: 3}
+      line: 'Why would Friend Lyka fight?
+
+'
+      voiceLine: {fileID: 8300000, guid: df5f2fdc4bfc3b746b19f3eef87e9d2e, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Lyka
+        icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
+      line: "The people that made you\u2026they\u2019re going to destroy my village
+        if I don\u2019t do anything. Briar here had his destroyed a long time ago.\r\n"
+      voiceLine: {fileID: 8300000, guid: a5b4810f607be0a41b955ebd59d4af45, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Adam
+        icon: {fileID: 21300000, guid: 9c47a99169fac9449a91727ed9210e2d, type: 3}
+      line: 'That is unfortunate.
+
+'
+      voiceLine: {fileID: 8300000, guid: 155b476d1a5dfe34397e6d153ab21d1a, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Adam
+        icon: {fileID: 21300000, guid: 9c47a99169fac9449a91727ed9210e2d, type: 3}
+      line: 'I do not understand this feeling.
+
+'
+      voiceLine: {fileID: 8300000, guid: 3aa327babaab948418907296b3d674f0, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Adam
+        icon: {fileID: 21300000, guid: 9c47a99169fac9449a91727ed9210e2d, type: 3}
+      line: 'My programming feels strange. I do not want your village to be destroyed.
+        It is cruel for them to do so.
+
+'
+      voiceLine: {fileID: 8300000, guid: ac0b9e00ab2a6ee4eace708c8e368ca5, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Briar
+        icon: {fileID: 21300000, guid: a63c2aecada68834ab06e5ce7823ac06, type: 3}
+      line: Then Adam, will you help us?
+      voiceLine: {fileID: 8300000, guid: ac0b9e00ab2a6ee4eace708c8e368ca5, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Adam
+        icon: {fileID: 21300000, guid: 9c47a99169fac9449a91727ed9210e2d, type: 3}
+      line: ' I will. I do not want any humans to be hurt, this is unnecessary violence;
+        this is not the vision my creator had. I know he would not agree with this.
+
+'
+      voiceLine: {fileID: 8300000, guid: 060ee14d708dae3429679a7aebe4bd6b, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
+    - character:
+        name: Lyka
+        icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
+      line: "\u2026Thank you, Adam.\r"
+      voiceLine: {fileID: 8300000, guid: b05beb5fa42490545847c020ebd4e97f, type: 3}
+      onLineStarted:
+        m_PersistentCalls:
+          m_Calls: []
+      textEffect: 0
+      effectStrength: 0
+      effectSpeed: 0
+      useCustomTypingSpeed: 0
+      typingSpeed: 0
+      itemRewardName: 
+      itemRewardAmount: 0
     onDialogueStarted:
       m_PersistentCalls:
         m_Calls: []
@@ -11889,7 +12735,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.x
-      value: 0.12459547
+      value: 0.12482066
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.y
@@ -11897,7 +12743,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.width
-      value: 0.7508091
+      value: 0.7498805
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.height

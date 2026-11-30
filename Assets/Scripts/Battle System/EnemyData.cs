@@ -16,7 +16,7 @@ namespace BattleUtils
     public class BattleRewardData
     {
         public int XPreward = 50;
-        public ItemData[] rewardItems;
+        public int rewardItemsPool = 1;
         public int scrapsReward;
     }
 }

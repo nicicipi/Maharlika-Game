@@ -663,7 +663,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.x
-      value: 0.12537314
+      value: 0.12482066
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.y
@@ -671,11 +671,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.width
-      value: 0.7482587
+      value: 0.7498805
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.height
-      value: 0.99999994
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1608576437782023635, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1681,8 +1681,8 @@ PolygonCollider2D:
       - {x: -2.125, y: 0.0625}
       - {x: -2.0625, y: 0}
       - {x: 0.52857566, y: 0}
-      - {x: 0.5386424, y: 1.3593832}
-      - {x: 2.4759848, y: 1.360151}
+      - {x: 0.7819338, y: 0.24719346}
+      - {x: 2.1979375, y: 0.28271723}
       - {x: 2.4870245, y: 0.0037971735}
       - {x: 4.375, y: 0}
       - {x: 4.8125, y: 0.375}

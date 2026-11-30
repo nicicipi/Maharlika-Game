@@ -16,8 +16,9 @@ MonoBehaviour:
   itemName: Grilled Fish
   itemDescription: Gives 80 SP. It's still so hot!
   itemsImage: {fileID: 21300000, guid: 8beae9b7f56fe484cb3b5d06da76bce5, type: 3}
+  isBattleItem: 0
   sellValue: 5
-  buyValue: 50
+  buyValue: 150
   amountOfAffect: 80
   affectType: 1
   isStackable: 1

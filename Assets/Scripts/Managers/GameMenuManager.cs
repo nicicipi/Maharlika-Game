@@ -8,22 +8,24 @@ using UnityEngine.UI;
 
 public class GameMenuManager : MonoBehaviour
 {
-    //[SerializeField] Image imageToFade;
+    //[SerializeField] Image imageToFade;   
 
     public GameObject menu;
     public GameObject DemoObject;
+    private bool restartGame;
     public void EndDemo()
     {
         StartCoroutine(DemoEndRoutine());
     }
-    private IEnumerator DemoEndRoutine()
+    private IEnumerator DemoEndRoutine()    
     {
+        restartGame = false;
         GameManager.Singleton.SetGameState(GameManager.GameState.Cutscene);
         yield return SceneTransition.instance.FadeToBlack();
         DemoObject.SetActive(true);
         yield return SceneTransition.instance.FadeFromBlack();
 
-        yield return new WaitForSeconds(10f);
+        yield return new WaitUntil( () => restartGame );
 
         yield return SceneTransition.instance.FadeToBlack();
         DemoObject.SetActive(false);
@@ -31,6 +33,11 @@ public class GameMenuManager : MonoBehaviour
         QuitGame();
         yield return SceneTransition.instance.FadeFromBlack();
         GameManager.Singleton.SetGameState(GameManager.GameState.Roaming);
+    }
+    public void RestartGame()
+    {
+        restartGame = true;
+
     }
     [Header("CharacterData")]
     public CharacterInfo[] characterInfos;

@@ -2,16 +2,14 @@ using BattleSystem;
 using BattleUtils;
 using Cinemachine;
 using SaveSystem;
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using UnityEngine.UI;
-using UnityEngine.UIElements;
 using static GameManager;
-using static Unity.VisualScripting.Member;
 
 public class BattleManager : MonoBehaviour
 {
@@ -51,11 +49,31 @@ public class BattleManager : MonoBehaviour
     private bool _waitingForPlayerInput = true;
     private bool _runningAway = false;
     private float _runawayChance = 0.3f;
+    private bool _enableRewards = false;
     private Coroutine _currentPlayerRoutine;
     private Coroutine _battleRoutine;
 
     [Header("Rewards")]
     [SerializeField] private List<BattleRewardData> _rewardsPool = new();
+    [SerializeField] private List<ItemData> tier1Pool = new();
+    [SerializeField] private List<ItemData> tier2Pool = new();
+    [SerializeField] private List<ItemData> tier3Pool = new();
+    [SerializeField] private List<ItemData> tier4Pool = new();
+    public ItemData GetRandomReward(int pool)
+    {
+        switch (pool)
+        {
+            case 1:
+                return tier1Pool[UnityEngine.Random.Range(0, tier1Pool.Count)];
+            case 2:
+                return tier2Pool[UnityEngine.Random.Range(0, tier2Pool.Count)];
+            case 3:
+                return tier3Pool[UnityEngine.Random.Range(0, tier3Pool.Count)];
+            case 4:
+                return tier4Pool[UnityEngine.Random.Range(0, tier4Pool.Count)];
+        }
+        return null;
+    }
     private void Awake()
     {
         if (instance != null && instance != this)
@@ -152,13 +170,13 @@ public class BattleManager : MonoBehaviour
     }
     #endregion
 
-    public void SetupBattle(List<EnemyData> Enemies, bool canRunAway, List<Character> PlayerCharacters = null, BattleInstantiator currentBattleTrigger = null)
+    public void SetupBattle(List<EnemyData> Enemies, bool canRunAway, List<Character> PlayerCharacters = null, BattleInstantiator currentBattleTrigger = null, bool enableRewards = true)
     {
         if (_battleRoutine != null)
             Debug.LogError("Battle is stil active");
-
+        StopAllCoroutines();
         _runawayChance = canRunAway ? 0.3f : 0f;
-
+        _enableRewards = enableRewards;
         _runningAway = false;
         _rewardsPool.Clear();
         GameManager.Singleton.SetGameState(GameState.Battle);
@@ -389,7 +407,7 @@ public class BattleManager : MonoBehaviour
             selectedSkill.targetSelection == TargetSelection.RandomEnemy ||
             selectedSkill.targetSelection == TargetSelection.RandomAlly)
         {
-            BattleCharacters target = enemy.priorityTarget != null ? enemy.priorityTarget : targets[Random.Range(0, targets.Count)];
+            BattleCharacters target = enemy.priorityTarget != null ? enemy.priorityTarget : targets[UnityEngine.Random.Range(0, targets.Count)];
             targets.Clear();
             targets.Add(target);
         }
@@ -465,7 +483,7 @@ public class BattleManager : MonoBehaviour
         switch (result)
         {
             case BattleResult.Victory:
-                if(_rewardsPool.Count > 0)
+                if(_rewardsPool.Count > 0 && _enableRewards)
                 {
                     BattleRewardsHandler.instance.PrepareRewardScreen(_rewardsPool);
                     BattleRewardsHandler.instance.DisplayMessages();
@@ -502,7 +520,7 @@ public class BattleManager : MonoBehaviour
     }
     public void RunAway(float chance)
     {
-        if (Random.value < chance)
+        if (UnityEngine.Random.value < chance)
         {
             _runningAway = true;
             battleNotice.ShowNotification("Succesfully ran away!");
@@ -549,7 +567,7 @@ public class BattleManager : MonoBehaviour
             case TargetSelection.RandomEnemy:
                 var aliveEnemiesRandom = enemytargets.Where(e => !e.isDead).ToList();
                 if (aliveEnemiesRandom.Count > 0)
-                    targets.Add(aliveEnemiesRandom[Random.Range(0, aliveEnemiesRandom.Count)]);
+                    targets.Add(aliveEnemiesRandom[UnityEngine.Random.Range(0, aliveEnemiesRandom.Count)]);
                 break;
             case TargetSelection.AllEnemies:
                 targets.AddRange(enemytargets);
@@ -561,7 +579,7 @@ public class BattleManager : MonoBehaviour
             case TargetSelection.RandomAlly:
                 var aliveAlliesRandom = allytargets.Where(p => !p.isDead).ToList();
                 if (aliveAlliesRandom.Count > 0)
-                    targets.Add(aliveAlliesRandom[Random.Range(0, aliveAlliesRandom.Count)]);
+                    targets.Add(aliveAlliesRandom[UnityEngine.Random.Range(0, aliveAlliesRandom.Count)]);
                 break;
             case TargetSelection.AllAllies:
                 targets.AddRange(allytargets);

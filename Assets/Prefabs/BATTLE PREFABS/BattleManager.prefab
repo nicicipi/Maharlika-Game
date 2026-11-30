@@ -1619,7 +1619,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6830172424884981168}
   m_Layer: 0
-  m_Name: GameObject
+  m_Name: BattleSlot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1854,6 +1854,24 @@ MonoBehaviour:
   - {fileID: 2222616459529144546}
   - {fileID: 7094878487424735576}
   _rewardsPool: []
+  tier1Pool:
+  - {fileID: 11400000, guid: 474600744845a6b419207077ebf8becb, type: 2}
+  - {fileID: 11400000, guid: 666b8733b26c42f49ab8f285b6bfd9fc, type: 2}
+  - {fileID: 11400000, guid: 676f84b9d8a92894e9c71eefd3ea9826, type: 2}
+  - {fileID: 11400000, guid: 91bed03c488e35b4eb2409e3341ebc1f, type: 2}
+  - {fileID: 11400000, guid: 6dfec6893b324c447a763b8b60a5e6f6, type: 2}
+  tier2Pool:
+  - {fileID: 11400000, guid: 06696a2858d99044dac678ddebced372, type: 2}
+  - {fileID: 11400000, guid: dd7ef1c2fcb7e1c45b7be939747cd1c8, type: 2}
+  - {fileID: 11400000, guid: 8e55b830cfe761f4683228f3d4e4b6d8, type: 2}
+  - {fileID: 11400000, guid: f6f85f67069d0fa4b8153940cf9cda86, type: 2}
+  tier3Pool:
+  - {fileID: 11400000, guid: a02268b3a362ad542911e309b451175d, type: 2}
+  - {fileID: 11400000, guid: 679d67dc8909477448b72e464a2fe516, type: 2}
+  - {fileID: 11400000, guid: 1e36b445c93544d4e9e2f65d143ef0a2, type: 2}
+  tier4Pool:
+  - {fileID: 11400000, guid: 8fa2959ee3c617843ab06ddb6dd19b22, type: 2}
+  - {fileID: 11400000, guid: 550b9f3d42537e447a5a8edde605e12c, type: 2}
 --- !u!114 &6725207821704206254
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1870,9 +1888,10 @@ MonoBehaviour:
   - Enemy: {fileID: 11400000, guid: 34bfc9a205fe56a4f8f2f7563f084d0c, type: 2}
     rewards:
       XPreward: 50
-      rewardItems: []
+      rewardItemsPool: 1
       scrapsReward: 0
   canRunAway: 0
+  _enableRewards: 1
   runAwayDistance: 2
   battleTriggerCooldown: 2
   shouldCompleteQuest: 0
@@ -2268,7 +2287,7 @@ Animator:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1781793915089896959}
-  m_Enabled: 1
+  m_Enabled: 0
   m_Avatar: {fileID: 0}
   m_Controller: {fileID: 9100000, guid: 3f1d5f8fd158d3d498dc80c1dce620a8, type: 2}
   m_CullingMode: 0
@@ -2662,7 +2681,7 @@ Animator:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2049592726614522995}
-  m_Enabled: 1
+  m_Enabled: 0
   m_Avatar: {fileID: 0}
   m_Controller: {fileID: 9100000, guid: 3f1d5f8fd158d3d498dc80c1dce620a8, type: 2}
   m_CullingMode: 0
@@ -3073,7 +3092,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1994377594031796370}
   m_Layer: 0
-  m_Name: GameObject (1)
+  m_Name: BattleSlot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4428,7 +4447,7 @@ GameObject:
   m_Component:
   - component: {fileID: 472138309351074025}
   m_Layer: 0
-  m_Name: GameObject (2)
+  m_Name: BattleSlot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5993,7 +6012,7 @@ Animator:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4778704118285866429}
-  m_Enabled: 1
+  m_Enabled: 0
   m_Avatar: {fileID: 0}
   m_Controller: {fileID: 9100000, guid: 3f1d5f8fd158d3d498dc80c1dce620a8, type: 2}
   m_CullingMode: 0

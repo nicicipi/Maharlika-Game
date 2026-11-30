@@ -4312,23 +4312,8 @@ MonoBehaviour:
     - character:
         name: ???
         icon: {fileID: 21300000, guid: a63c2aecada68834ab06e5ce7823ac06, type: 3}
-      line: "They\u2019re gone\u2026\r"
-      voiceLine: {fileID: 0}
-      onLineStarted:
-        m_PersistentCalls:
-          m_Calls: []
-      textEffect: 0
-      effectStrength: 0
-      effectSpeed: 0
-      useCustomTypingSpeed: 0
-      typingSpeed: 0
-      itemRewardName: 
-      itemRewardAmount: 0
-    - character:
-        name: ???
-        icon: {fileID: 21300000, guid: a63c2aecada68834ab06e5ce7823ac06, type: 3}
-      line: "Who are you\u2026?\r"
-      voiceLine: {fileID: 0}
+      line: "They\u2019re gone\u2026 Who are you\u2026?\r"
+      voiceLine: {fileID: 8300000, guid: 69791e718e7efe9469dba6f1ce80c355, type: 3}
       onLineStarted:
         m_PersistentCalls:
           m_Calls: []
@@ -4343,7 +4328,7 @@ MonoBehaviour:
         name: Lyka
         icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
       line: "I\u2019m Lyka. What\u2019s your name?\r\r"
-      voiceLine: {fileID: 0}
+      voiceLine: {fileID: 8300000, guid: b660bfe53f50b214a93957dcd3b3d303, type: 3}
       onLineStarted:
         m_PersistentCalls:
           m_Calls: []
@@ -4358,7 +4343,7 @@ MonoBehaviour:
         name: Lyka
         icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
       line: "I heard you scream for help. I couldn\u2019t just leave you behind.\r\r"
-      voiceLine: {fileID: 0}
+      voiceLine: {fileID: 8300000, guid: cd347f640e486824db9166f9300ab274, type: 3}
       onLineStarted:
         m_PersistentCalls:
           m_Calls: []
@@ -4372,24 +4357,9 @@ MonoBehaviour:
     - character:
         name: Briar
         icon: {fileID: 21300000, guid: a63c2aecada68834ab06e5ce7823ac06, type: 3}
-      line: I'm Briar...
-      voiceLine: {fileID: 0}
-      onLineStarted:
-        m_PersistentCalls:
-          m_Calls: []
-      textEffect: 0
-      effectStrength: 0
-      effectSpeed: 0
-      useCustomTypingSpeed: 0
-      typingSpeed: 0
-      itemRewardName: 
-      itemRewardAmount: 0
-    - character:
-        name: Briar
-        icon: {fileID: 21300000, guid: a63c2aecada68834ab06e5ce7823ac06, type: 3}
-      line: "You didn\u2019t hesitate in defeating the robots, that\u2019s very brave
-        of you.\r\n"
-      voiceLine: {fileID: 0}
+      line: "I'm Briar... You didn\u2019t hesitate in defeating the robots, that\u2019s
+        very brave of you.\r\n"
+      voiceLine: {fileID: 8300000, guid: 77a2f6402a8a3a3499750f22769720cb, type: 3}
       onLineStarted:
         m_PersistentCalls:
           m_Calls: []
@@ -4404,7 +4374,7 @@ MonoBehaviour:
         name: Lyka
         icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
       line: "I\u2019m just doing what I can. "
-      voiceLine: {fileID: 0}
+      voiceLine: {fileID: 8300000, guid: 4dff85b6e7d03364b99df8f96d8b75d6, type: 3}
       onLineStarted:
         m_PersistentCalls:
           m_Calls: []
@@ -4419,7 +4389,7 @@ MonoBehaviour:
         name: Lyka
         icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
       line: "My village is about to be destroyed.\r"
-      voiceLine: {fileID: 0}
+      voiceLine: {fileID: 8300000, guid: 4efece7541a205241aa23f93a1899733, type: 3}
       onLineStarted:
         m_PersistentCalls:
           m_Calls: []
@@ -4434,7 +4404,7 @@ MonoBehaviour:
         name: Lyka
         icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
       line: "Our land will be taken from us, I can\u2019t just stand by.\r"
-      voiceLine: {fileID: 0}
+      voiceLine: {fileID: 8300000, guid: f4a54586e8435f74e8bc1d9fb3aa7242, type: 3}
       onLineStarted:
         m_PersistentCalls:
           m_Calls: []
@@ -4449,7 +4419,7 @@ MonoBehaviour:
         name: Lyka
         icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
       line: Especially when CARE CO. is the one involved.
-      voiceLine: {fileID: 0}
+      voiceLine: {fileID: 8300000, guid: eb0d8093d43c0d243adcf6cdb7ec01a6, type: 3}
       onLineStarted:
         m_PersistentCalls:
           m_Calls: []
@@ -4463,23 +4433,8 @@ MonoBehaviour:
     - character:
         name: Briar
         icon: {fileID: 21300000, guid: a63c2aecada68834ab06e5ce7823ac06, type: 3}
-      line: I see.
-      voiceLine: {fileID: 0}
-      onLineStarted:
-        m_PersistentCalls:
-          m_Calls: []
-      textEffect: 0
-      effectStrength: 0
-      effectSpeed: 0
-      useCustomTypingSpeed: 0
-      typingSpeed: 0
-      itemRewardName: 
-      itemRewardAmount: 0
-    - character:
-        name: Briar
-        icon: {fileID: 21300000, guid: a63c2aecada68834ab06e5ce7823ac06, type: 3}
-      line: "I\u2026was in the same situation as you.\r"
-      voiceLine: {fileID: 0}
+      line: "I see. I\u2026was in the same situation as you."
+      voiceLine: {fileID: 8300000, guid: ec24285f35230514f863a017eec3cff7, type: 3}
       onLineStarted:
         m_PersistentCalls:
           m_Calls: []
@@ -4494,7 +4449,7 @@ MonoBehaviour:
         name: Lyka
         icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
       line: "What do you mean?\r"
-      voiceLine: {fileID: 0}
+      voiceLine: {fileID: 8300000, guid: 720514bf36558cf42b9153110f821317, type: 3}
       onLineStarted:
         m_PersistentCalls:
           m_Calls: []
@@ -4510,7 +4465,7 @@ MonoBehaviour:
         icon: {fileID: 21300000, guid: a63c2aecada68834ab06e5ce7823ac06, type: 3}
       line: "Long ago\u2026my village was destroyed, our land taken. Everyone gone...
         except me.\r\n"
-      voiceLine: {fileID: 0}
+      voiceLine: {fileID: 8300000, guid: 66dc018d0c24dc84fa334caf34c912dd, type: 3}
       onLineStarted:
         m_PersistentCalls:
           m_Calls: []
@@ -4525,7 +4480,7 @@ MonoBehaviour:
         name: Briar
         icon: {fileID: 21300000, guid: a63c2aecada68834ab06e5ce7823ac06, type: 3}
       line: "Those robots. They were the ones who took everything from me.\r"
-      voiceLine: {fileID: 0}
+      voiceLine: {fileID: 8300000, guid: 37448cc5dbcc2ae49a0411f6a96fa1a9, type: 3}
       onLineStarted:
         m_PersistentCalls:
           m_Calls: []
@@ -4541,7 +4496,7 @@ MonoBehaviour:
         icon: {fileID: 21300000, guid: a63c2aecada68834ab06e5ce7823ac06, type: 3}
       line: "I never stopped running since but the robots\u2026they\u2019ve been
         coming more to the forest. \r"
-      voiceLine: {fileID: 0}
+      voiceLine: {fileID: 8300000, guid: ad15d64757a99da4394a50f6f2f2c79c, type: 3}
       onLineStarted:
         m_PersistentCalls:
           m_Calls: []
@@ -4556,7 +4511,7 @@ MonoBehaviour:
         name: Briar
         icon: {fileID: 21300000, guid: a63c2aecada68834ab06e5ce7823ac06, type: 3}
       line: "But I don\u2019t want to be scared anymore. Thanks to what you did."
-      voiceLine: {fileID: 0}
+      voiceLine: {fileID: 8300000, guid: a94a60ed79653c445a159319ec3ab7f9, type: 3}
       onLineStarted:
         m_PersistentCalls:
           m_Calls: []
@@ -4571,7 +4526,7 @@ MonoBehaviour:
         name: Lyka
         icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
       line: "To be honest, I\u2019m terrified. "
-      voiceLine: {fileID: 0}
+      voiceLine: {fileID: 8300000, guid: 56a6813bf9e88b54ca5d8ee6538a808d, type: 3}
       onLineStarted:
         m_PersistentCalls:
           m_Calls: []
@@ -4587,7 +4542,7 @@ MonoBehaviour:
         icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
       line: "I\u2019m scared of what they\u2019ll do to my village, I\u2019m scared
         of what they\u2019ll do to our home. \r"
-      voiceLine: {fileID: 0}
+      voiceLine: {fileID: 8300000, guid: 03b4f7403f4f7b147a7aa51d79e61dd3, type: 3}
       onLineStarted:
         m_PersistentCalls:
           m_Calls: []
@@ -4603,7 +4558,7 @@ MonoBehaviour:
         icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
       line: "But I can\u2019t just let that happen, I have to be brave because I
         need to be.\r"
-      voiceLine: {fileID: 0}
+      voiceLine: {fileID: 8300000, guid: f70a4eaa4ce55834e98bfa101641a607, type: 3}
       onLineStarted:
         m_PersistentCalls:
           m_Calls: []
@@ -4633,7 +4588,7 @@ MonoBehaviour:
         name: Briar
         icon: {fileID: 21300000, guid: a63c2aecada68834ab06e5ce7823ac06, type: 3}
       line: "You have a very strong will, Lyka\u2026\r"
-      voiceLine: {fileID: 0}
+      voiceLine: {fileID: 8300000, guid: 0b6b24da897603642abd4582ce11e8e6, type: 3}
       onLineStarted:
         m_PersistentCalls:
           m_Calls: []
@@ -4648,7 +4603,7 @@ MonoBehaviour:
         name: Lyka
         icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
       line: "...?\r"
-      voiceLine: {fileID: 0}
+      voiceLine: {fileID: 8300000, guid: 6535e9247fe79714190c907bef7b8c52, type: 3}
       onLineStarted:
         m_PersistentCalls:
           m_Calls: []
@@ -4663,7 +4618,7 @@ MonoBehaviour:
         name: Briar
         icon: {fileID: 21300000, guid: a63c2aecada68834ab06e5ce7823ac06, type: 3}
       line: "I\u2019ll help you. "
-      voiceLine: {fileID: 0}
+      voiceLine: {fileID: 8300000, guid: 3eab2994f009add4eb153ed142dee077, type: 3}
       onLineStarted:
         m_PersistentCalls:
           m_Calls: []
@@ -4678,7 +4633,7 @@ MonoBehaviour:
         name: Lyka
         icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
       line: Briar, you don't have to.
-      voiceLine: {fileID: 0}
+      voiceLine: {fileID: 8300000, guid: 335d426d3defedf478f5e9ba1736ba7e, type: 3}
       onLineStarted:
         m_PersistentCalls:
           m_Calls: []
@@ -4693,7 +4648,7 @@ MonoBehaviour:
         name: Briar
         icon: {fileID: 21300000, guid: a63c2aecada68834ab06e5ce7823ac06, type: 3}
       line: No. I want to.
-      voiceLine: {fileID: 0}
+      voiceLine: {fileID: 8300000, guid: 954732a33129c564f8f711e8e5dfe2f8, type: 3}
       onLineStarted:
         m_PersistentCalls:
           m_Calls: []
@@ -4708,7 +4663,7 @@ MonoBehaviour:
         name: Briar
         icon: {fileID: 21300000, guid: a63c2aecada68834ab06e5ce7823ac06, type: 3}
       line: "I don\u2019t want the same thing to happen to you too."
-      voiceLine: {fileID: 0}
+      voiceLine: {fileID: 8300000, guid: 7f321e792e77a7f41b138e617540e4ed, type: 3}
       onLineStarted:
         m_PersistentCalls:
           m_Calls: []
@@ -4723,7 +4678,7 @@ MonoBehaviour:
         name: Briar
         icon: {fileID: 21300000, guid: a63c2aecada68834ab06e5ce7823ac06, type: 3}
       line: "I- don\u2019t know much about fighting but I know I can support you.\r"
-      voiceLine: {fileID: 0}
+      voiceLine: {fileID: 8300000, guid: 77ac502a1726a404a837420ca398e2f0, type: 3}
       onLineStarted:
         m_PersistentCalls:
           m_Calls: []
@@ -4738,7 +4693,7 @@ MonoBehaviour:
         name: Briar
         icon: {fileID: 21300000, guid: a63c2aecada68834ab06e5ce7823ac06, type: 3}
       line: I can make potions that will help you.
-      voiceLine: {fileID: 0}
+      voiceLine: {fileID: 8300000, guid: 4b2d842a83b256047a1c30feb85c28aa, type: 3}
       onLineStarted:
         m_PersistentCalls:
           m_Calls: []
@@ -4753,7 +4708,7 @@ MonoBehaviour:
         name: Lyka
         icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
       line: Well then...
-      voiceLine: {fileID: 0}
+      voiceLine: {fileID: 8300000, guid: fd92b2677140b134ba38c3f95cc64617, type: 3}
       onLineStarted:
         m_PersistentCalls:
           m_Calls: []
@@ -4768,7 +4723,7 @@ MonoBehaviour:
         name: Lyka
         icon: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
       line: I look forward to it.
-      voiceLine: {fileID: 0}
+      voiceLine: {fileID: 8300000, guid: ca8c163fc3dac124a8ce66a14ffecf6a, type: 3}
       onLineStarted:
         m_PersistentCalls:
           m_Calls: []

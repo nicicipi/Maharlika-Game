@@ -16,8 +16,9 @@ MonoBehaviour:
   itemName: Conical Hat
   itemDescription: This is a villager's hat.
   itemsImage: {fileID: 21300000, guid: 3a54a854f6d68cf4c84cdb750f80f764, type: 3}
-  sellValue: 0
-  buyValue: 0
+  isBattleItem: 0
+  sellValue: 100
+  buyValue: 500
   amountOfAffect: 0
   affectType: 0
   isStackable: 0

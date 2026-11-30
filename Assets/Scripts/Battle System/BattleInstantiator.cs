@@ -10,6 +10,7 @@ public class BattleInstantiator : MonoBehaviour
 {
     [SerializeField] private EnemyData[] enemyDatas;
     [SerializeField] private bool canRunAway;
+    [SerializeField] private bool _enableRewards = true;
     [SerializeField] private float runAwayDistance = 2f;
 
     [SerializeField] private float battleTriggerCooldown = 2f;
@@ -21,7 +22,7 @@ public class BattleInstantiator : MonoBehaviour
     [SerializeField] private int battleMusicIndex;
 
     public string questToComplete;
-
+    
     public UnityEvent OnDefeat;
     public UnityEvent OnPlayerRun;
     public UnityEvent OnBattleEnd;
@@ -45,7 +46,7 @@ public class BattleInstantiator : MonoBehaviour
     public void SetupBattle()
     {
         int selectedBattle = Random.Range(0, enemyDatas.Length);
-        BattleManager.instance.SetupBattle(enemyDatas.ToList(), canRunAway, null, this);
+        BattleManager.instance.SetupBattle(enemyDatas.ToList(), canRunAway, null, this, _enableRewards);
 
         //BattleRewardsHandler.instance.markQuestComplete = shouldCompleteQuest;
         //BattleRewardsHandler.instance.questToComplete = questToComplete;

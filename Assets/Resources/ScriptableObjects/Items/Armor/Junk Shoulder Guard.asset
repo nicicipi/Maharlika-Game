@@ -17,8 +17,8 @@ MonoBehaviour:
   itemDescription: Junk Shoulder Guard
   itemsImage: {fileID: 21300000, guid: bf01954f301619140baafc0de82bc3a6, type: 3}
   isBattleItem: 0
-  sellValue: 0
-  buyValue: 0
+  sellValue: 100
+  buyValue: 500
   amountOfAffect: 0
   affectType: 0
   isStackable: 0

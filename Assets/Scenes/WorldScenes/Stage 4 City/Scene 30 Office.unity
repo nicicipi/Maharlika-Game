@@ -139,6 +139,10 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
+      propertyPath: orthographic size
+      value: 7.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.x
       value: 0.12482066
       objectReference: {fileID: 0}
@@ -787,11 +791,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
---- !u!1 &180514676 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4244304153565597372, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
-  m_PrefabInstance: {fileID: 180514675}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &193567792
 GameObject:
   m_ObjectHideFlags: 0
@@ -841,19 +840,20 @@ MonoBehaviour:
   - Enemy: {fileID: 11400000, guid: e4cca720c8c15e54a8949e4447a3c59c, type: 2}
     rewards:
       XPreward: 50
-      rewardItems: []
+      rewardItemsPool: 1
       scrapsReward: 0
   - Enemy: {fileID: 11400000, guid: 41ccf58d57e03c44f8455e55f4fff9e9, type: 2}
     rewards:
       XPreward: 50
-      rewardItems: []
+      rewardItemsPool: 1
       scrapsReward: 0
   - Enemy: {fileID: 11400000, guid: 6760edcb5651b0c46bc5c40e49c14bac, type: 2}
     rewards:
       XPreward: 50
-      rewardItems: []
+      rewardItemsPool: 1
       scrapsReward: 0
   canRunAway: 0
+  _enableRewards: 0
   runAwayDistance: 2
   battleTriggerCooldown: 2
   shouldCompleteQuest: 0
@@ -1122,7 +1122,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.size
-      value: 4
+      value: 17
       objectReference: {fileID: 0}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[0].line
@@ -1138,34 +1138,71 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[3].line
-      value: "I didn\u2019t think you\u2019d actually make the journey.\r\n"
+      value: 'Leave our homeland alone!
+
+'
       objectReference: {fileID: 0}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[4].line
-      value: But he couldn't do anything since there are many people who wanted to
-        protect this land.
+      value: 'So aggressive. I was expecting you to be more level-headed.
+
+'
       objectReference: {fileID: 0}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[5].line
-      value: Too bad that it is burning due to a "forest fire".
+      value: "But alas it is safe to conclude that I can\u2019t reason with simple-minded
+        people. \r\n"
       objectReference: {fileID: 0}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[6].line
-      value: You're monsters!
+      value: "You don\u2019t even understand what that land can be used for! The
+        potential it holds! The resources within!\r"
       objectReference: {fileID: 0}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[7].line
-      value: We are machines. Do not get it wrong. We are the future.
+      value: ' It is not yours for the taking!
+
+'
       objectReference: {fileID: 0}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[8].line
-      value: Initiating Execution.
+      value: "You don\u2019t understand how many lives you have destroyed.\r\n"
       objectReference: {fileID: 0}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[9].line
-      value: 'I have to help him!
+      value: "And I will see to it that you\u2019ll never do this to anyone again!\r\n"
+      objectReference: {fileID: 0}
+    - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
+      propertyPath: dialogue.dialogueLines.Array.data[10].line
+      value: "I\u2019ve seen you found my old prototype.\r\n"
+      objectReference: {fileID: 0}
+    - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
+      propertyPath: dialogue.dialogueLines.Array.data[11].line
+      value: "I threw it out all those years ago, it does not serve a purpose anymore.
+        \r\n"
+      objectReference: {fileID: 0}
+    - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
+      propertyPath: dialogue.dialogueLines.Array.data[12].line
+      value: 'I had to compromise for the sake of the business.
 
 '
+      objectReference: {fileID: 0}
+    - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
+      propertyPath: dialogue.dialogueLines.Array.data[13].line
+      value: 'Your business is what caused my people to die. Our homes were destroyed.  '
+      objectReference: {fileID: 0}
+    - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
+      propertyPath: dialogue.dialogueLines.Array.data[14].line
+      value: Our lives were just gone like that.
+      objectReference: {fileID: 0}
+    - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
+      propertyPath: dialogue.dialogueLines.Array.data[15].line
+      value: "Why can\u2019t you see that? "
+      objectReference: {fileID: 0}
+    - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
+      propertyPath: dialogue.dialogueLines.Array.data[16].line
+      value: "I\u2019m merely doing what\u2019s important. But if you can\u2019t
+        see that then I\u2019ll simply use force.\r"
       objectReference: {fileID: 0}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[0].voiceLine
@@ -1182,35 +1219,63 @@ PrefabInstance:
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[3].voiceLine
       value: 
-      objectReference: {fileID: 8300000, guid: 1a44534650f33ca4f831c92734114299, type: 3}
+      objectReference: {fileID: 8300000, guid: 4bae7fd3d13263346bebd08080fb7e8c, type: 3}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[4].voiceLine
       value: 
-      objectReference: {fileID: 8300000, guid: ec300f92870321d4b9d3d2b9011c1fa3, type: 3}
+      objectReference: {fileID: 8300000, guid: 8a80bb7d4f8e33e4c880e6317679da35, type: 3}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[5].voiceLine
       value: 
-      objectReference: {fileID: 8300000, guid: 13657f6453860894fafa1567b6a3e407, type: 3}
+      objectReference: {fileID: 8300000, guid: 65a9801832684614aa5b9f802fbdd3ae, type: 3}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[6].voiceLine
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 8300000, guid: b74f27f057623ff4c82c9c87f0d65940, type: 3}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[7].voiceLine
       value: 
-      objectReference: {fileID: 8300000, guid: 08080d4116009b94aa65479ffff7476a, type: 3}
+      objectReference: {fileID: 8300000, guid: bf2cef2b074fc3c4e9eaad49d7399b70, type: 3}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[8].voiceLine
       value: 
-      objectReference: {fileID: 8300000, guid: 0c6131af269ee9a4b8426434af3508fe, type: 3}
+      objectReference: {fileID: 8300000, guid: f21209b4cd472ea43ba92ba217d22203, type: 3}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[9].voiceLine
       value: 
-      objectReference: {fileID: 8300000, guid: 13989c94f59ea344796973ad745351cc, type: 3}
+      objectReference: {fileID: 8300000, guid: 470d775efef26f2479e3b84d5e07fb35, type: 3}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[0].textEffect
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
+      propertyPath: dialogue.dialogueLines.Array.data[10].voiceLine
+      value: 
+      objectReference: {fileID: 8300000, guid: 850b1cfba1a34df4ebf6819bfd4cf1cb, type: 3}
+    - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
+      propertyPath: dialogue.dialogueLines.Array.data[11].voiceLine
+      value: 
+      objectReference: {fileID: 8300000, guid: 8df439b5b5384ec4b8ac3cc82794c8c2, type: 3}
+    - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
+      propertyPath: dialogue.dialogueLines.Array.data[12].voiceLine
+      value: 
+      objectReference: {fileID: 8300000, guid: b910d9a07f0543648abe424674fe4ed9, type: 3}
+    - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
+      propertyPath: dialogue.dialogueLines.Array.data[13].voiceLine
+      value: 
+      objectReference: {fileID: 8300000, guid: ac160b6877a62744587f03656c433fb6, type: 3}
+    - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
+      propertyPath: dialogue.dialogueLines.Array.data[14].voiceLine
+      value: 
+      objectReference: {fileID: 8300000, guid: 1b628b8bb7783e64fa87f7bec5485305, type: 3}
+    - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
+      propertyPath: dialogue.dialogueLines.Array.data[15].voiceLine
+      value: 
+      objectReference: {fileID: 8300000, guid: 55d3135a17b80a04e96ff4061d30a383, type: 3}
+    - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
+      propertyPath: dialogue.dialogueLines.Array.data[16].voiceLine
+      value: 
+      objectReference: {fileID: 8300000, guid: 9c6990edbb96e984881a2cc8ddc8dfbc, type: 3}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[1].textEffect
       value: 0
@@ -1225,7 +1290,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[8].textEffect
-      value: 2
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[0].effectSpeed
@@ -1253,7 +1318,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[8].effectSpeed
-      value: 0.1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[0].character.icon
@@ -1294,42 +1359,42 @@ PrefabInstance:
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[3].character.icon
       value: 
-      objectReference: {fileID: 127396286, guid: df20e4a8fbcdb734797f04e57acc3932, type: 3}
+      objectReference: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[3].character.name
-      value: Mayor
+      value: Lyka
       objectReference: {fileID: 0}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[4].character.icon
       value: 
-      objectReference: {fileID: 739409480, guid: b695a2e45af4d4a49856d2422d22da16, type: 3}
+      objectReference: {fileID: 127396286, guid: df20e4a8fbcdb734797f04e57acc3932, type: 3}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[4].character.name
-      value: RB-05
+      value: Mayor
       objectReference: {fileID: 0}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[5].character.icon
       value: 
-      objectReference: {fileID: 739409480, guid: b695a2e45af4d4a49856d2422d22da16, type: 3}
+      objectReference: {fileID: 127396286, guid: df20e4a8fbcdb734797f04e57acc3932, type: 3}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[5].character.name
-      value: RB-05
+      value: Mayor
       objectReference: {fileID: 0}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[6].character.icon
       value: 
-      objectReference: {fileID: 1142570752, guid: 0e0fb7ce46e3c9d4bab0d8abd0649b4f, type: 3}
+      objectReference: {fileID: 127396286, guid: df20e4a8fbcdb734797f04e57acc3932, type: 3}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[6].character.name
-      value: Chief
+      value: Mayor
       objectReference: {fileID: 0}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[7].character.icon
       value: 
-      objectReference: {fileID: 739409480, guid: b695a2e45af4d4a49856d2422d22da16, type: 3}
+      objectReference: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[7].character.name
-      value: RB-05
+      value: Lyka
       objectReference: {fileID: 0}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[7].effectStrength
@@ -1338,14 +1403,14 @@ PrefabInstance:
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[8].character.icon
       value: 
-      objectReference: {fileID: 739409480, guid: b695a2e45af4d4a49856d2422d22da16, type: 3}
+      objectReference: {fileID: 21300000, guid: 13fb3cf19d03d4844b8df11071955c1b, type: 3}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[8].character.name
-      value: RB-05
+      value: Lyka
       objectReference: {fileID: 0}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[8].effectStrength
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[9].character.icon
@@ -1354,6 +1419,62 @@ PrefabInstance:
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[9].character.name
       value: Lyka
+      objectReference: {fileID: 0}
+    - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
+      propertyPath: dialogue.dialogueLines.Array.data[10].character.icon
+      value: 
+      objectReference: {fileID: 127396286, guid: df20e4a8fbcdb734797f04e57acc3932, type: 3}
+    - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
+      propertyPath: dialogue.dialogueLines.Array.data[10].character.name
+      value: Mayor
+      objectReference: {fileID: 0}
+    - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
+      propertyPath: dialogue.dialogueLines.Array.data[11].character.icon
+      value: 
+      objectReference: {fileID: 127396286, guid: df20e4a8fbcdb734797f04e57acc3932, type: 3}
+    - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
+      propertyPath: dialogue.dialogueLines.Array.data[11].character.name
+      value: Mayor
+      objectReference: {fileID: 0}
+    - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
+      propertyPath: dialogue.dialogueLines.Array.data[12].character.icon
+      value: 
+      objectReference: {fileID: 127396286, guid: df20e4a8fbcdb734797f04e57acc3932, type: 3}
+    - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
+      propertyPath: dialogue.dialogueLines.Array.data[12].character.name
+      value: Mayor
+      objectReference: {fileID: 0}
+    - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
+      propertyPath: dialogue.dialogueLines.Array.data[13].character.icon
+      value: 
+      objectReference: {fileID: 21300000, guid: a63c2aecada68834ab06e5ce7823ac06, type: 3}
+    - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
+      propertyPath: dialogue.dialogueLines.Array.data[13].character.name
+      value: Briar
+      objectReference: {fileID: 0}
+    - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
+      propertyPath: dialogue.dialogueLines.Array.data[14].character.icon
+      value: 
+      objectReference: {fileID: 21300000, guid: a63c2aecada68834ab06e5ce7823ac06, type: 3}
+    - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
+      propertyPath: dialogue.dialogueLines.Array.data[14].character.name
+      value: Briar
+      objectReference: {fileID: 0}
+    - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
+      propertyPath: dialogue.dialogueLines.Array.data[15].character.icon
+      value: 
+      objectReference: {fileID: 21300000, guid: a63c2aecada68834ab06e5ce7823ac06, type: 3}
+    - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
+      propertyPath: dialogue.dialogueLines.Array.data[15].character.name
+      value: Briar
+      objectReference: {fileID: 0}
+    - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
+      propertyPath: dialogue.dialogueLines.Array.data[16].character.icon
+      value: 
+      objectReference: {fileID: 127396286, guid: df20e4a8fbcdb734797f04e57acc3932, type: 3}
+    - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
+      propertyPath: dialogue.dialogueLines.Array.data[16].character.name
+      value: Mayor
       objectReference: {fileID: 0}
     - target: {fileID: 5469018493871744654, guid: cd9a9c94c7bcb524fb41fddf747a36a3, type: 3}
       propertyPath: dialogue.dialogueLines.Array.data[0].itemRewardAmount
@@ -1830,19 +1951,20 @@ MonoBehaviour:
   - Enemy: {fileID: 11400000, guid: e4cca720c8c15e54a8949e4447a3c59c, type: 2}
     rewards:
       XPreward: 50
-      rewardItems: []
+      rewardItemsPool: 1
       scrapsReward: 0
   - Enemy: {fileID: 11400000, guid: d86c56e6bfd97814083d0c1bd4e8bfc5, type: 2}
     rewards:
       XPreward: 50
-      rewardItems: []
+      rewardItemsPool: 1
       scrapsReward: 0
   - Enemy: {fileID: 11400000, guid: 6963a4c1c74a5c0498b481014dd58550, type: 2}
     rewards:
       XPreward: 50
-      rewardItems: []
+      rewardItemsPool: 1
       scrapsReward: 0
   canRunAway: 0
+  _enableRewards: 0
   runAwayDistance: 2
   battleTriggerCooldown: 2
   shouldCompleteQuest: 0
@@ -2465,11 +2587,10 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1477178158}
-  - component: {fileID: 1477178157}
   - component: {fileID: 1477178156}
   - component: {fileID: 1477178155}
   m_Layer: 0
-  m_Name: DemoEnd
+  m_Name: GameEndTrigger
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2532,48 +2653,6 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 10, y: 4.136122}
   m_EdgeRadius: 0
---- !u!114 &1477178157
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1477178154}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 51c007226d51c034b9bcd2162a48b4ed, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  oneShot: 1
-  disableAfterTrigger: 1
-  collisionTag: Player
-  onTriggerEnter:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1477178155}
-        m_TargetAssemblyTypeName: GameRestart, Assembly-CSharp
-        m_MethodName: RestartGame
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  onTriggerExit:
-    m_PersistentCalls:
-      m_Calls: []
-  onAwake:
-    m_PersistentCalls:
-      m_Calls: []
-  onEnable:
-    m_PersistentCalls:
-      m_Calls: []
-  onStart:
-    m_PersistentCalls:
-      m_Calls: []
 --- !u!4 &1477178158
 Transform:
   m_ObjectHideFlags: 0
@@ -3308,19 +3387,20 @@ MonoBehaviour:
   - Enemy: {fileID: 11400000, guid: 6743f25679f629c45ae86ea7c6cf24de, type: 2}
     rewards:
       XPreward: 500
-      rewardItems: []
+      rewardItemsPool: 1
       scrapsReward: 0
   - Enemy: {fileID: 11400000, guid: 9654fc86fedbd364da160c2150baff3c, type: 2}
     rewards:
       XPreward: 500
-      rewardItems: []
+      rewardItemsPool: 1
       scrapsReward: 0
   - Enemy: {fileID: 11400000, guid: 9654fc86fedbd364da160c2150baff3c, type: 2}
     rewards:
       XPreward: 500
-      rewardItems: []
+      rewardItemsPool: 1
       scrapsReward: 0
   canRunAway: 0
+  _enableRewards: 0
   runAwayDistance: 2
   battleTriggerCooldown: 2
   shouldCompleteQuest: 0
@@ -3342,10 +3422,10 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 180514676}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
+      - m_Target: {fileID: 1477178155}
+        m_TargetAssemblyTypeName: GameRestart, Assembly-CSharp
+        m_MethodName: RestartGame
+        m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine

@@ -17,8 +17,8 @@ MonoBehaviour:
   itemDescription: 
   itemsImage: {fileID: 21300000, guid: 3f40319dc33c4094998b63faf54952ea, type: 3}
   isBattleItem: 0
-  sellValue: 0
-  buyValue: 0
+  sellValue: 100
+  buyValue: 500
   amountOfAffect: 0
   affectType: 0
   isStackable: 0

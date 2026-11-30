@@ -17,8 +17,8 @@ MonoBehaviour:
   itemDescription: Simple slingshot.
   itemsImage: {fileID: 21300000, guid: 246d49d0dd7ffc74792529944f81f7b2, type: 3}
   isBattleItem: 0
-  sellValue: 0
-  buyValue: 0
+  sellValue: 100
+  buyValue: 500
   amountOfAffect: 0
   affectType: 0
   isStackable: 0
