@@ -50,7 +50,7 @@ public class EnemyNoticeEffect : MonoBehaviour
     {
         if (agentAnimations != null)
         {
-            agentAnimations.FacePlayer();
+            //agentAnimations.FacePlayer();
         }
 
         if (noticeAnimator != null)

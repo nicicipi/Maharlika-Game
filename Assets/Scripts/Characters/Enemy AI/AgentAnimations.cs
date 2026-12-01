@@ -64,7 +64,7 @@ public class AgentAnimations : MonoBehaviour
             // Player is to the right.
             SetVisualYRotation(facingRightYRotation);
         }
-        else
+        else if (lookDirection.x < 0f)
         {
             // Player is to the left.
             SetVisualYRotation(facingLeftYRotation);

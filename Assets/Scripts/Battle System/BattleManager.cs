@@ -60,6 +60,8 @@ public class BattleManager : MonoBehaviour
     [SerializeField] private List<ItemData> tier3Pool = new();
     [SerializeField] private List<ItemData> tier4Pool = new();
     private int lastReward = 1;
+    private bool _hasNextBattle = false;
+
     public ItemData GetRandomReward(int pool)
     {
         switch (pool)
@@ -175,11 +177,12 @@ public class BattleManager : MonoBehaviour
     }
     #endregion
 
-    public void SetupBattle(List<EnemyData> Enemies, bool canRunAway, List<Character> PlayerCharacters = null, BattleInstantiator currentBattleTrigger = null, bool enableRewards = true)
+    public void SetupBattle(List<EnemyData> Enemies, bool canRunAway, List<Character> PlayerCharacters = null, BattleInstantiator currentBattleTrigger = null, bool enableRewards = true, bool hasNextBattle = false)
     {
         if (_battleRoutine != null)
             Debug.LogError("Battle is stil active");
         StopAllCoroutines();
+        _hasNextBattle = hasNextBattle;
         _runawayChance = canRunAway ? 0.3f : 0f;
         _enableRewards = enableRewards;
         _runningAway = false;
@@ -512,13 +515,7 @@ public class BattleManager : MonoBehaviour
                 }
                 break;
         }
-        bool nextBattle = false;
-        if (_currentBattleTrigger.OnBattleEnd != null)
-        {
-            nextBattle = true;
-        }
-
-        if (nextBattle)
+        if (_hasNextBattle)
         {
             GameManager.Singleton.SetGameState(GameState.Roaming);
             _currentBattleTrigger.OnBattleEnd?.Invoke();

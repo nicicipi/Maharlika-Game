@@ -144,19 +144,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.x
-      value: 0
+      value: 0.12499999
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.y
-      value: 0.023706896
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.width
-      value: 1
+      value: 0.75151515
       objectReference: {fileID: 0}
     - target: {fileID: 391318700928512082, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_NormalizedViewPortRect.height
-      value: 0.95366377
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1608576437782023635, guid: cf179ded0eee6e14d8737f6b8e4b6a2c, type: 3}
       propertyPath: m_LocalPosition.x
@@ -854,6 +854,7 @@ MonoBehaviour:
       scrapsReward: 0
   canRunAway: 0
   _enableRewards: 0
+  _hasNextBattle: 1
   runAwayDistance: 2
   battleTriggerCooldown: 2
   shouldCompleteQuest: 0
@@ -1965,6 +1966,7 @@ MonoBehaviour:
       scrapsReward: 0
   canRunAway: 0
   _enableRewards: 0
+  _hasNextBattle: 1
   runAwayDistance: 2
   battleTriggerCooldown: 2
   shouldCompleteQuest: 0
@@ -3392,6 +3394,7 @@ MonoBehaviour:
       scrapsReward: 0
   canRunAway: 0
   _enableRewards: 0
+  _hasNextBattle: 1
   runAwayDistance: 2
   battleTriggerCooldown: 2
   shouldCompleteQuest: 0

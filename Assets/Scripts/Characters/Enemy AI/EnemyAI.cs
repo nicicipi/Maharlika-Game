@@ -84,7 +84,12 @@ public class EnemyAI : MonoBehaviour
             }
 
             Vector2 movementInput = movementDirectionSolver.GetDirectionToMove(steeringBehaviours, aiData);
-            if(movementInput.x != 0)
+            if (movementInput.x == 0)
+            {
+                yield return null;
+                continue;
+            }
+            if(movementInput.x != 0 && aiData.GetTargetsCount() != 0)
                 _spriteRenderer.flipX = movementInput.x < 0;
             if (aiData != null && aiData.currentTarget != null && OnPointerInput != null && aiData.currentTarget.position != null)
             {
