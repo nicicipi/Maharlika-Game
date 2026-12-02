@@ -6,12 +6,26 @@ using UnityEngine;
 
 public class LoadSaveButton : MonoBehaviour
 {
+    public PlayerData CustomSaveFile = new PlayerData();
+    public bool easterEgg = false;
     public string SaveFileName = "Save1";
     public TextMeshProUGUI SaveName;
     public TextMeshProUGUI SceneName;
 
     private PlayerData _saveFile;
-
+    private void Update()
+    {
+        if(easterEgg && Input.GetKeyDown(KeyCode.F8))
+        {
+            LoadEasterEgg();
+        }
+    }
+    private void LoadEasterEgg()
+    {
+        _saveFile = CustomSaveFile;
+        SaveName.text = SaveFileName;
+        SceneName.text = "Special save for a special guy";
+    }
     private void OnEnable()
     {
         LoadPlayerData();
